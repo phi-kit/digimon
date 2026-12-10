@@ -1,0 +1,3 @@
+# Ganimon
+
+A Crustacean Digimon that stuck the metal data dissolved in the Net Ocean to its body, rapidly enhancing its combat ability. It attacks with the gigantic blade on its left foreleg and the grip of its strong right foreleg and defends with the spine-covered shell that covers itself, inflicting damage to attacking opponents, so it's a confident person with substantial self-confidence in battle. Its weak points are its joint parts and its belly, but because it's also aware of that, it never shows that chink in its armor. It likes to entrap its opponents, and has a rascally personality. Its Special Move is aiming its left foreleg at the opponent's neck (Scissors Execution).

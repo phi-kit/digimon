@@ -1,0 +1,3 @@
+# Chaos Dukemon
+
+Another form of Dukemon, which has awoken to its instincts as a Virus-species. Its heart and thoughts are completely Dark Side, and it is nothing more than the "Digital Hazard" that brings calamity to the Digital World. It is clad in black, demonic armor refined from high purity Chrome Digizoid just like Dukemon, and its right hand can become the demonic lance "Balmung" while its left hand can become the demonic shield "Gorgon". It is definitely a being set in opposition to Dukemon. Its Special Moves are the powerful barrage of attacks of its demonic lance (Demon's Disaster), and firing a dark wave which corrodes everything from the demonic shield in its left hand (Judecca Prison).

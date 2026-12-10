@@ -1,0 +1,3 @@
+# Black War Greymon
+
+A Virus-species War Greymon feared as the "Jet-black Dragon Warrior". Although its creed and principles are the polar opposite of those of the Virus Busters War Greymon, it exists for the sake of its own peculiar "Justice". It detests cowardice and foul play, and it doesn't consider itself a fellow of vulgar Digimon, even if they are of the same Virus-species. The full details of how it converted to a Virus are a mystery, and the "Brave Shield" equipped to its back is not engraved with the Crest of Courage. Its Special Move is similar to War Greymon's "Gaia Force", except that it takes all of the "negative emotions" within this world and concentrates them into one spot, and then fires it (Ankoku no Gaia Force).

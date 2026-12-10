@@ -1,0 +1,3 @@
+# Cannonbeemon
+
+A massive Digimon that defends the mysterious "aerial, covert honey base, Royal Base". The aerial base is exposed to danger from a full 360°, but with a bombarding barrage fired simultaneously from the gigantic arms container on top of it, it can completely cover a vast range. Also, even if the opponent is strongly armored, it can shoot them clean through with its high-caliber laser cannon, as its Special Move "Nitro Stinger". Its "Sky Rocket ∞" fires shots from its container, which boasts an innumerable number of loaded ordnance, and will continue on like raging waves until its watch is ended.

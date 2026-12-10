@@ -1,0 +1,3 @@
+# Red Vegimon
+
+A strengthened version of Vegimon whose entire body has ripened and turned red. It has high intelligence and offensive ability, unlike Vegimon, who is still unripe. This red, ripened form is Vegimon's true form, and it is possible that the harsher environments found on the Folder Continent caused Vegimon to take on this original form. Its personality has turned even more devious and cunning. Its Special Move is a spewing out its putrid, poison-laced breath (Hazard Breath). Anyone who carelessly tries to take it on, mistaking it for an ordinary Vegimon, will no doubt meet a terrible fate.

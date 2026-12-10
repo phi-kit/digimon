@@ -1,0 +1,3 @@
+# Tuskmon
+
+A super-heavyweight class Dinosaur Digimon that grew gigantic horns from both of its shoulders. It holds the alias "Panzer Digimon", from how it will destroy all obstructions in sight as it charges forth due to its reckless personality. It specializes in performing charging tackles, and countless Digimon have been sunk by this attack. The star symbols on its two arms represent the number of Digimon it has defeated (100 represented by one star). Also, it is a fool's errand to attempt to break the horns on Tuskmon's shoulders, as the broken horns will fall out and get replaced with new ones, just like sharks' teeth. Its Special Move is a superdreadnought-class punch (Panzer Knuckle).

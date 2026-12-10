@@ -1,0 +1,3 @@
+# Silphymon
+
+A Beast Man Digimon which Jogress-evolved from Aquilamon and Tailmon. It possesses tenacious leg strength, and its leaping power is said to reach great heights. Also, it is able to fly about by spreading both of its arms and soaring like a glider after leaping high into the sky. Because it processes the information detected by the radar on its ears as images, and transmits it to the head-mounted display equipped to its head, it is able to accurately find the opponent regardless of day and night. Its Special Moves are firing off energy shots while extending both of its arms ahead of itself (Top Gun), and gliding at super-speed from the sky above to crash a shock wave into the opponent (Dual Sonic).

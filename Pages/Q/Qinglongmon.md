@@ -1,0 +1,3 @@
+# Qinglongmon
+
+One of the Four Holy Beasts who protect the Digital World, it guards the East and releases intense lightning strikes. It is a legendary being like the other Four Holy Beast Digimon, and its strength is said to equal that of a god. Also, it is counted as one of the Four Great Dragons alongside Holydramon, Goddramon, and Megidramon, and is the most deified existence among them. However, although it is a divine being, it will not easily cooperate with humans and the weak, and it is not likely to lend help to its allies unless there is something serious. Its Special Move is loosing intense thunderbolts from the sky, with divine fury (Sourai).

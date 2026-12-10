@@ -1,0 +1,3 @@
+# Metal Garurumon (Black)
+
+A Virus-type Metal Garurumon equipped with cold-based weapons all over its body. It has a fearsome personality, in that once the Laser Sights on its snout lock onto its prey, it will pursue them relentlessly and bombard them with missiles regardless of whether they are friend or foe. Its Special Move is cold air that freezes everything in an instant (Cocytus Breath). In addition, it wipes out the opponent with its "Garuru Tomahawk", in which it launches a gigantic missile called the Freeze Bomber from its chest, and "Grace Cross Freezer", in which it fires its weapons all at once.

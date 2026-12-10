@@ -1,0 +1,3 @@
+# Togemon
+
+A Plant Digimon which has the appearance of a gigantic cactus. It can store nutrient data within its body, and can even survive for a long time in the empty desert areas. What it's thinking usually can't be understood at all by trying to discern it from its facial expression, as it spends most of the day staring off into space. However, once Togemon is angered, that expression changes completely, it starts getting violent, and it becomes unable to settle down. Its Special Move is further hardening the thorns on the ends of its arms and bang-bang striking with them (Chikuchiku Bang-bang).

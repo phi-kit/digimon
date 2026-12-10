@@ -1,0 +1,3 @@
+# Dracumon
+
+The Dark Area's most mischievous Digimon. For the sake of a prank, it will meet the challenge unflinchingly even if it is accompanied by some risk. It once nearly got itself killed trying to graffiti the faces of all four of the Four Holy Beasts...(it's unknown whether it succeeded). It was once a bloodsucking Digimon, but these days it forgets to suck blood, and it seems it's trying to play some kind of trick on the Royal Knights. It is said that those who look into the "Eye of Nightmare" cast from the evil eyes on the palms of its hands have their hearts completely dominated by Dracumon. Also, appropriately for a vampire, it seems to have a biting attack technique using its fangs called "Undead Fang".

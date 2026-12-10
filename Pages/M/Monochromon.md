@@ -1,0 +1,3 @@
+# Monochromon
+
+An Ankylosaur Digimon with a rhinoceros-like horn growing on its snout. As its huge horn grows, it becomes large enough to account for half of its body length. The hard substance covering a portion of its horn and half its body is as hard as diamond, and it is said that there is nothing that cannot be penetrated by this horn. Monochromon can be said to be a Digimon that excels in both offense and defense. It is herbivorous and has a relatively docile personality, but once it is angered, it will continue to unleash terrifying counterattacks from its heavy tank-like body. Its Special Move is a powerful flame shot (Volcano Strike).

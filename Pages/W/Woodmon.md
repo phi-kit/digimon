@@ -1,0 +1,3 @@
+# Woodmon
+
+A Plant Digimon with the appearance of a large, withered tree. It usually disguises itself as an ordinary tree, and lives by grabbing Digimon that pass by and draining their energy. In addition, it is able to move about using its root-like feet. It has a frenzied personality, and never stops attacking once it is angered. Although its defense is high due to its hard trunk, it is vulnerable to fire, and is very poor against Flame-species Digimon like Meramon and Birdramon, which it regards as enemies. Its Special Move is extending its branch-shaped arms and stabbing the enemy, completely draining them of their energy (Branch Drain).

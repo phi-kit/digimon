@@ -1,0 +1,3 @@
+# Galgomon
+
+A Beast Man Digimon that evolved from Terriermon and is a Hunter Digimon skilled in hunting. Despite its outward appearance, it uses attacks of unparalleled accuracy and its nimble movements to reliably bring down the opponent. Its leg strength is strong enough for it to jump sky high, and it is also able to spread out its ears to glide. Although it usually has a cheerful personality, it gets out of hand once it is angered. It is obsessed with its cherished "D-VI'S 503xx" jeans. Its Special Moves are the vulcans on both of its arms (Gatling Arm), and getting under the opponent's bosom, then thrusting up a Gatling Arm from below (Dumdum Upper).

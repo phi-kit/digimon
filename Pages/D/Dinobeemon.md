@@ -1,0 +1,3 @@
+# Dinobeemon
+
+A Mutation Digimon which Jogress-evolved from Stingmon and XV-mon. A chimera of a dragon and an insect, it is a Digimon which possesses the name Terrible Bee. It is hard to classify its species as either a Dragon type or an Insect type, but its Insect nature has distinctively emerged. It flies through the sky with its four wings, and accurately perceives the opponent with the compound eyes on its head, so it can reliably choke the life out of its opponent. Also, Dinobeemon possesses a considerably ferocious personality. Its Special Move is the Dance of Hell in which its nimble movements leave behind afterimages while it chops up the opponent (Hell Masquerade).

@@ -1,0 +1,3 @@
+# Ex-Tyranomon
+
+A Puppet Digimon that sneaks around within a Tyranomon-shaped plush toy. The reason why it is a Tyranomon plush toy is unclear, but it is likely that the mysterious Digimon that is stealing away inside just broke into the plush toy that was closest. However, this plush toy possesses power rivaling that of Monzaemon at its limits and the defensive power of an impregnable fortress, so ordinary Digimon and the like are completely unable to oppose it. However, like Monzaemon, if nothing is pulling its strings, then it is nothing but an ornament. Its Special Moves are "Pretty Attack", which emanates from its adorable body, and an evil orb unleashed by the Digimon hiding within it (Black Matter).

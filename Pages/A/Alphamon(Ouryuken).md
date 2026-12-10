@@ -1,0 +1,3 @@
+# Alphamon(Ouryuken)
+
+A form in which Ouryumon achieved a miraculous evolution and became a sword through the operation of the magic circle of Digimoji that Alphamon unleashed. Ouryumon is the Ultimate of the experimental "Prototype Digimon" that pursued further fighting strength, and by becoming a sword, all of that fighting strength was devoted exclusively to its attacks. To swing the Ouryuken is to wield all of the power contained within an Ultimate Digimon, so to speak, so it isn't a sword that can be swung by an average Digimon, and there aren't any average Digimon that can take the blow.

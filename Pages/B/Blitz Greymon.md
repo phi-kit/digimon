@@ -1,0 +1,3 @@
+# Blitz Greymon
+
+An ultimate form of Greymon-species Digimon, it is a subspecies of War Greymon armed with electric-powered weapons. It reinforces its heavyweight grappling with electricity, striking with the "Plasma Stakes" on both arms, which send electric current flowing into even the sturdiest of structures and destroying them from within. It is capable of rotating the "Thunder Verniers" on its back to face forward, from which it fires electricity, or using them while faced backwards to propel it forward. Not only that, it is capable of releasing plasma particles into its surroundings and using them to erect a barrier around it (Elec Guard).

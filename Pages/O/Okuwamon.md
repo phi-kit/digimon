@@ -1,0 +1,3 @@
+# Okuwamon
+
+As an evolution of Kuwagamon, it evolved more balefully than Kabuterimon-species Digimon. It was enhanced with a particular focus on Kuwagamon's inferior defensive side. As for its offensive side, the reconnaissance ability of its antennae was improved, and the attack accuracy of its scissors was increased. In addition, it has been proven that it possesses not only its survival instinct but also its destructive impulses as its primary traits. It can be said that it is a more aggressive evolved form. Its Special Move is an enhanced version of "Scissor Arms" that can clip through even a diamond with a hardness of 10 (Scissor Arms Ω).

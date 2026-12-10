@@ -1,0 +1,3 @@
+# Bun
+
+Bun is a Child Digital Digimon of the Unknown-attribute attribute. First introduced in 1997, it stands as a distinct species cataloged in the official Digimon Reference Book. In combat, it is recognized for signature techniques such as Spinning Tail Cyclone.

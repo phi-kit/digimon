@@ -1,0 +1,3 @@
+# Toropiamon
+
+A Plant Digimon that inhabits jungles. It is thought to have evolved into this gaudy appearance by taking in the data of various trees and fruits. Its scent, which is like a mixture of all kinds of fruits, is so intense that those who are not used to it will get knocked out cold. The droplets secreted from its leaves, which act as wings, are so toxic that they can even dissolve iron. Its Special Move is dispersing a large amount of explosive pollen from the petals around its neck (Petally Carnage). Also, its "Tropical Venom", a gas spewed out of its mouth, is a potent poison that matures within its body, and causes those who inhale it to melt into mush from within.

@@ -1,0 +1,3 @@
+# Minervamon
+
+A God Man Digimon which belongs to the Olympos XII and has the appearance of a maiden. Though it has an extremely short physique, it possesses superhuman strength it uses to freely wield a greatsword as large as its own body. It possesses a cheerful personality due to its childlike innocence, but when its emotions become violently unstable, it gets into a bad mood which causes selfish and willful (problematic) behavior that no one can help it cope with. Its Special Moves are a forward rolling slash unleashed from its greatsword "Olympia" (Strike Roll) and a horizontal spinning slash too quick to catch with the eyes (Madness Merry-go-round). "Strike Roll" splits the ground, and "Madness Merry-go-round" creates a large tornado.

@@ -1,0 +1,3 @@
+# Porcupamon
+
+Categorized as one of the Red Data Digimon species, it is a rare Digimon that fears its extinction. Although it was not originally a species that inhabited the Dark Area, it was driven off by various species of Digimon, and now it lives in the Dark Area. Its body is covered in a special razor material, and although its wickedly-dressed suit is an extreme adaptation, it is thought to be camouflage in order to stay alive in the violent Dark Area. Its Special Moves are stabbing the opponent with its pointed body hair (Madness Broach), and slashing at them with its edged claws (Slap and Rip).

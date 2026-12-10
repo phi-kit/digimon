@@ -1,0 +1,3 @@
+# Manticoremon
+
+A ferocious Demon Beast Digimon that prefers the Digicores of Virus Digimon. It is employed by Angel-species Digimon, who noticed its fixation on fiendish viruses. It lacks intelligence and reason, and its sole raison d'être is simply to crave for and consume the data of others. Its Special Moves are firing energy shots from the three mouths on its head and arms (Trinity Gospel), and skewering the enemy with its three tails and injecting a strong acid into their body (Acid Injection). There are times when even the Angel-species Digimon that employed Manticoremon are unable to control it due to the extreme brutality it displays during battle.

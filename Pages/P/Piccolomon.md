@@ -1,0 +1,3 @@
+# Piccolomon
+
+A Fairy Digimon that is fluent in magic. It can recite the advanced programming language of another dimension, allowing it to generate miracles with the appearance of magic. This miraculous Digimon is able to pop up in every place, time, and space, and although its body is small, it can seal away the enemy's abilities with its own special ability, and then pulverize the opponent with a mighty blow. With its mischief-loving personality, it enjoys making computers run wild with its cherished spear, "Fairy Tale", that it always holds in its hands (although it has no ill intent). Its Special Move is a super-powerful bomb packed with computer viruses (Bit Bomb). Despite its appearance, it uses terrifying attacks.

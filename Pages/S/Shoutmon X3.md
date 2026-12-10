@@ -1,0 +1,3 @@
+# Shoutmon X3
+
+A warrior called the "Physical Mode", born from three Digimon's combat instinct and possessing the fundamental abilities of "Spirit, Skill, and Power" in great supply. Its motion is rich with maneuverability, and it makes sport of the enemy with its acrobatic movements. It appears slender and because its flexible body joints absorb and dissipate the force they receive, it possesses the ability to resist impacts. The "V" on its chest can not only fire its "Three Victorize", which sweeps away hordes of opponents in a single strike, but can also be detached and used as the gigantic boomerang "Victorize Boomerang", instead of as a sword, as it is an all-purpose weapon that can even be thrown.

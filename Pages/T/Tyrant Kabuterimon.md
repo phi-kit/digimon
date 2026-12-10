@@ -1,0 +1,3 @@
+# Tyrant Kabuterimon
+
+The "King of Bugs" which governs all Insect Digimon. Its stronghold, the "Under Forest", exists deep underneath the darkest forest, and it is said that it only moves at night. It is able to manipulate every Insect Digimon at will, so it almost never fights in person. Due to the high density Chrome Digizoid which compose its shell, it is thought to be impossible for ordinary Digimon to even scratch it. The red-hot explosion which it emits from its entire body (Shine of Bee) is impossible to defend against, and instantly reduces all of its opponents to ash. Also, its "Bee Cyclone" summons all of its insect followers, to construct an impenetrable wall of bugs.

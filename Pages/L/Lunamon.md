@@ -1,0 +1,3 @@
+# Lunamon
+
+A Mammal Digimon which has an appearance like a rabbit, born from the fusion of moon-watching data. With its large ears, it is able to recognize sounds from any distance, and despite its timidity, it develops attachments easily and can't stand being alone. Its Special Moves are scratching with claws that are lovely at first glance, but are filled with dark power (Luna Claw), and concentrating power in its forehead antenna, then firing a beautiful water orb at the opponent (Tear Shoot). Also, it is able to twirl its ears, swallowing up the opponent in the vortex of bubbles generated (Lop-ear Ripple).

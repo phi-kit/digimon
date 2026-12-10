@@ -1,0 +1,3 @@
+# Ankylomon
+
+An Ankylosaur Digimon whose whole body is covered in hardened skin. Not only is its skin hardened, but it also has hard protuberances coming out all over, and so its charge attack has extraordinary destructive power. As a fundamental result of being a herbivorous Digimon, it is not ferocious, but it is decidedly not timid, and possesses a brave personality. Its Special Moves are leaping high into the sky despite its appearance, then crushing the opponent under its large build (Megaton Press), and violently beating the opponent with the iron sphere on the tip of its tail (Tail Hammer). Those that suffer this technique have their body's wire frame completely shattered.

@@ -1,0 +1,3 @@
+# Armagemon
+
+A Super-Ultimate Digimon that was born when Diablomon's Babies fused in large quantities, causing a mutation. Diablomon had the ability to make many copies of itself, but they were characterized by having lesser abilities than the original possessed. However, by producing Babies in large quantities and then fusing them, it did not disperse its abilities, but instead was able to attain power greater than Diablomon by condensing them into one being. Also, Diablomon-species Digimon are special Digimon that are affiliated with neither light nor darkness. Its Special Moves are firing energy shells from its back into the sky, which fall like rain as scattered beams (Black Rain), and a destructive energy wave emitted from its gaping maw (Ultimate Flare).

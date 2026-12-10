@@ -1,0 +1,3 @@
+# Guilmon
+
+A Digimon which has an appearance like a dinosaur that still retains its youth. Although it is still a Child, its potential as a "Combat Species", something which all Digimon naturally possess, is very high, and it hides the ferocious personality of a carnivorous beast. The mark drawn on its abdomen is called the "Digital Hazard", which is inscribed on those that have the potential to cause massive damage to computer data. However, as long as this ability is used peacefully, it can probably become a being that protects the Digital World. Its Signature Move is destroying rocks with its sturdy foreclaws (Rock Breaker). Its Special Move is spewing out a powerful flame shot (Fireball).

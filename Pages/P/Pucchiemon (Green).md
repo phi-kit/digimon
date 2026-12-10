@@ -1,0 +1,3 @@
+# Pucchiemon (Green)
+
+An Armor-level Fairy Digimon which evolved through the power of the "Digimental of Kindness". Owning a whimsical personality, it loves to have its head stroked and to share secrets with others, and can be found singing songs when in a good mood. However, it hates having its tail touched, and it will fall into a foul mood and refuse to listen to you if you keep trying. Its power isn't strong, but it has the strange ability to becalm its opponents. Furthermore, the number of individuals of this green species is very low, and their presence is considered valuable. Its Special Move releases a soft light that causes a loss of fighting spirit and soothes the hearts of its enemies (Heartner Beam).

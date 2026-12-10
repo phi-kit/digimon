@@ -1,0 +1,3 @@
+# Metal Greymon(Alterous Mode)
+
+Metal Greymon, who acquired immense power by mechanizing its upper body, has been updated with further mechanization to its right arm. With the accumulation of fierce battles that it has lived through, it transformed its right arm into a huge energy cannon called "Alterous" so that it can fight against tough enemies that draw near. Its Special Moves are concentrating energy into the "Alterous" and firing subluminal bombardments (Positron Blaster), and a positron sword in which it converts the energy it has accumulated into a blade (Alter Blade). It exhibits its full combat ability at both close and long range, and has been remodeled to defeat any tough enemy it encounters.

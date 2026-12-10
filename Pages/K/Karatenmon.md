@@ -1,0 +1,3 @@
+# Karatenmon
+
+A Demon Man Digimon which has an appearance like a Shugenja. It is a follower of the Daitengu Digimon, and its face is the epitome of a crow. It excels in Shugendo, and freely manipulates its Genriki. The two swords that Karatenmon possesses are called the "Irataka no Ken", and contain strong magical powers. Its Signature Move, "Satori", consists of reading the opponent's spirit to anticipate their attacks. Its Special Move is flapping its jet black wings, driving its feathers into the opponent with a shock wave (Shougekiha). Karatenmon was adopted from a winning Digimon entry in the "Digimon Web Dot-art Contest" which belonged to Mr. Masaki Shima from Ibaraki prefecture.

@@ -1,0 +1,3 @@
+# Indaramon
+
+One of the "Deva Digimon", it is a Perfect Digimon with a form resembling the Horse. As a follower of the Four Holy Beasts Digimon Zhuqiaomon, it has an intolerably arrogant personality. When it opens its mouth only bragging comes out, and it is constantly fussing over the glossiness of its mane and tail. It indulges in its talents, and ridicules those who work hard. Among the Deva, it is on especially bad terms with Vajramon. Though it fusses over its appearance, in battle it is comparatively unrefined; using the gigantic Bǎo Bèi trumpet shell tied to its arms, it beats the opponent down by wielding it like a cudgel. Its Special Move is blowing the Bǎo Bèi using its tremendous lung capacity, generating ultrasonic waves (Adhomukha).

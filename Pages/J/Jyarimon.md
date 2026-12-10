@@ -1,0 +1,3 @@
+# Jyarimon
+
+An extremely scarce Digimon, whose population is small. The Babies of Dragon-species Digimon are small in absolute number, and it is said that most of them are captured or die before they grow up. You wouldn't know it to look at it, but there are tiny, closely packed fangs growing within its mouth, and it is foreseen that it will grow into a powerful Dragon-species Digimon. Although it is powerless, it has the disposition to face those with bodies larger than its own, and that becomes the reason for its low survival rate. It attacks with bubbles heated by the constant high temperatures within its body.

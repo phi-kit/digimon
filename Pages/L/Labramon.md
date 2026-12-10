@@ -1,0 +1,3 @@
+# Labramon
+
+A Beast Digimon which has an appearance like a real dog. It is said that the Child-level is the final form of artificial Digimon, and although the prevailing view says that it won't evolve further than this, there exist unconfirmed reports of it having evolved further than that, too. Perhaps, some sort of miracle might stimulate an evolution in Labramon. It is exceedingly faithful to its Tamer, and feels called to protect them. Its Signature Move "Cure Liqueur" restores and optimizes the data of weakened Digimon. Its Special Move is generating a hyper-oscillation with a powerful bark (Retriever-bark).

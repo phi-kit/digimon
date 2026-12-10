@@ -1,0 +1,3 @@
+# Pumpmon
+
+A plush toy Digimon with a pumpkin head. There's an urban legend that says Pumpmon came to be when mutations developed in a computer virus created during the season of the Western holiday of "Halloween". However, though it doesn't inflict any harm at all because it was not a malignant virus, its external appearance belies its possession of powerful offensive ability. As you can tell even from looking at its blank face, a rare expression of emotions is characteristic of Puppet Digimon. Its Special Move is manifesting a gigantic pumpkin in the air, and then squashing the opponent with it (Trick or Treat).

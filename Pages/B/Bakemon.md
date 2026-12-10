@@ -1,0 +1,3 @@
+# Bakemon
+
+A ghost Digimon completely covered by a cloth over its head. As it is a wicked being born from darkness, it is said that computers possessed by Bakemon instantly have their systems destroyed. Everything within the cloth is wrapped in mystery, and it is rumored that a portion of the shadow of its true form has become a black hole. It dislikes direct attacks because its fighting strength isn't great. Its Special Move "Hell's Hand" pulls the captured enemy all the way to hell. Also, its "Death Charm", which casts a powerful spell, seems to bring annihilation in a matter of seconds unless they are the possessor of a tenacious spirit.

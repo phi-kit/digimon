@@ -1,0 +1,3 @@
+# Bosamon
+
+A Lesser Digimon that evolved from Pyonmon. Its bangs have grown out, hiding its eyes, so it can now move around without worrying about others looking at it. Its shy personality has changed into one that is calm. It now has two long ears and its sense of hearing has developed. It is able to perceive sound in three dimensions, and listening to conversations between fellow Digimon from a distance has become its hobby. It has a lot of information about things that it has not experienced firsthand thanks to that. It hates fighting, and quickly detects the approach of an enemy, and leaves the area. Even if the escape is blocked, it will hide itself while startling the opponent with its combo attack "Mikkomi", in which it slaps them with its ears.

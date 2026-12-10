@@ -1,0 +1,3 @@
+# Cerberumon
+
+A Demon Beast Digimon called the "Watchdog of Hell". The claws on its feet are hard enough to easily tear through Chrome Digizoid, if they have a low purity. Also, its body is protected by a hard living shell, which has the ability to instantly repair any damage it incurs. The armor on its shoulders each possess sentience, and are able to instantly sense an attack coming from any direction, then report it to Cerberumon's central body. Its Signature Move, "Inferno Gate", is opening a "Hell Gate" engraved in the earth, then casting the opponent through it to the jet-black Dark Area. Its Special Move is a red-hot jet of flames (Hellfire).

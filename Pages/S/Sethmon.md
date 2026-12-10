@@ -1,0 +1,3 @@
+# Sethmon
+
+An Armor-level Demon Beast Digimon that evolved through the power of the "Digimental of Love". Because the power of the Digimental of Love was too great, it was unable to control it, and so it was converted into the power of hatred. Its body is colored a baleful red, and it has the power to create calamitous storms. As it is the polar opposite of Holsmon, it is thought that they are the embodiments of the duality of love and hatred possessed by the "Digimental of Love". Its Special Moves are a hot wind that rages in the desert (Heat Storm), and striking with its two gigantic tusks (Tusk Driver).

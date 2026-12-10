@@ -1,0 +1,3 @@
+# Centalmon
+
+A half-man, half-beast Digimon with a humanoid upper body and a bestial lower body. Its body is protected by a hard substance secreted onto the surface from its insides, and its right arm has fused to become one with its weapon. The ducts extending from its back spout high-pressure vapor, allowing it to move at near-sonic speed, though only for an instant. It has outstanding defense, attack, and speed. It is extremely prideful, and absolutely despises being ordered around or restrained. Its Special Move is using the Hunting Cannon which has become one with its right arm. It is near impossible to evade this attack. However, because this attack expends a large amount of energy, Centalmon avoids battle whenever possible.

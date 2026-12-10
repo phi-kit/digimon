@@ -1,0 +1,3 @@
+# Ancient Irismon
+
+Possessing the attribute of "Wind", it is one of the legendary Ten Warriors Digimon that saved the ancient Digital World. An Ultimate who existed only in the distant past, it has golden wings and a beautiful rainbow-colored figure. With its golden wings it soars around the vast skies, and it is said that by erecting rainbow bridges it can move freely even through the earth and sea. Ancient Irismon's beauty and abilities were later passed on to the "Bird Man" and "Fairy Digimon". Its Special Moves are continuously generating a colossal storm (Storm Gazer), and firing a super-fused laser that shines with the seven colors (Rainbow Symphony).

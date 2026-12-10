@@ -1,0 +1,3 @@
+# Chrysalimon
+
+An Adult Digimon whose appearance resembles a chrysalis. In order to evolve into a stronger Digimon, the Child-level Keramon entered a chrysalis-like state and began conserving its energy. As a result, it is completely unable to move, but it is protected by its tough shell, and can attack the opponent with the tentacles extending from its back. In some cases, it can evolve to Perfect without becoming an Adult, but it is able to evolve to a stronger Perfect by evolving to Chrysalimon. Its Special Move is destroying the opponent's configuration data with the tentacles extending from its back (Data Crusher).

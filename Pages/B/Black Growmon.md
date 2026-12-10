@@ -1,0 +1,3 @@
+# Black Growmon
+
+A Demon Dragon Digimon that is called the "Jet-black Demon Dragon". Although it is fundamentally the same species as Growmon, it has more of a Virus-species' nature, and is said to be the natural form of Growmon. Unlike a Growmon raised by a Tamer, it can roughly be described as having gone feral. Black Growmon's roar is identical to Growmon's, having the power to shake the solid earth, and before battle it raises its voice to an offensive roar to intimidate the opponent. Its Signature Move is developing plasma along the blades on both of its elbows, then striking the opponent (Plasma Blade). Its Special Move is spewing out a powerful blaze with a roar (Exhaust Flame).

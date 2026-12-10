@@ -1,0 +1,3 @@
+# Regalecusmon
+
+An aloof Aquatic Digimon that hates crowds. It is a pirate who repeatedly assaults and plunders the feeding grounds and territories of other Digimon, and also the ruler of the abyss that stands at the apex of the food chain due to its overwhelming power. Its sword, which it made after tearing off a Zudomon's horn, and the giant pincer on its left arm are symbols of awe that strike fear into those who lay their eyes upon them. Its Special Moves are piercing the enemy with the sword in its right hand, accompanied by a flash of lightning (Briona Strike), and blowing away everything around it, including seawater, with plasma discharged from its pincer (Reactor Discharge).

@@ -1,0 +1,3 @@
+# Liamon
+
+A Holy Beast Digimon that exudes the style of a "King", even though it is only an Adult. It is said to be a Digimon that evolved from Liollmon, but there are even fewer surviving individuals than those of Liollmon, so its existence is becoming an "illusion". It tends to prefer capturing prey that is stronger than itself, and it has often been observed commencing an attack against an Ultimate Digimon without even flinching. Its Special Moves are charging and then releasing electricity generated in its mane (Thunder of King), and reliably aiming at the opponent's vitals with its fangs (Critical Strike).

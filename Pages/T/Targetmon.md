@@ -1,0 +1,3 @@
+# Targetmon
+
+An obstinate-species Puppet Digimon equipped with the extremely wide-angle, high resolution "Yarimasu Gurasan" (with blur correction), which reliably lock onto the desired target without missing. It performs humiliating attacks on the opponent with the sneakers it seems to have mistakenly put on both its hands. Its Special Moves are repeatedly striking the opponent with the sneakers on both of its arms (Dengeki Haguhagu Sneaker), and losing control of itself and charging (Tongari Head). Also, no matter how depressed it is when it loses, it is a tough Digimon that will revive itself over and over with the "Anja Serenade" in its heart.

@@ -1,0 +1,3 @@
+# DORUguremon
+
+A colossal Beast Dragon Digimon whose form was released through the Interface on its brow by the potent life-force data of the legendary beast, the "Dragon", which slept within the deepest parts of its Digicore, and that holds the alias of "Final Enemy". With its overwhelming stature it can demolish any dauntlessly courageous Digimon, and even the attacks of the "Nightmare Soldiers" are deflected with one sweep of its wing. It is highly intelligent, and won't reveal its existence carelessly, so it is difficult to even detect it. Its Special Moves are firing a supermassive iron sphere more than ten times its own size, crushing the opponent in one hit (Metal Meteor), and skewering the opponent before flinging them up into the sky (Bloody Tower).

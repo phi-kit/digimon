@@ -1,0 +1,3 @@
+# Octmon
+
+A Mollusk Digimon that was discovered from the virus used by a fiendish hacker to crash a rival's research computer. It has a nasty habit of collecting things; the tips of its tentacles are affixed with claws obtained from a Devidramon's data, and it is clad throughout with Digi-Treasure which it gathered from the bottom of the Net Ocean. Fujitsumon, a kind of tiny Shellfish-type Digimon, cling to the pot it wears on its head. These Fujitsumon develop their senses, and it is thought that they have formed a symbiotic relationship so that if they sense danger they inform Octmon. Its Special Move is shooting a bullet packed with potently toxic ink (Kaimei Bokujū).

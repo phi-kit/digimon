@@ -1,0 +1,3 @@
+# Pinochimon
+
+Built from the body of a cursed Jyureimon, it is an Ultimate Puppet Digimon. It is thought that it was probably a single fiendish hacker that constructed Pinochimon from Jyureimon's data. It has an appearance like a marionette, but it can move under its own volition. Its personality is detestable, as it tells fibs, and when a computer presents false information, it is the work of Pinochimon. Its Special Move is packing gunpowder into its revolver-style hammer, then striking with its strongest technique (Bullet Hammer). If one suffers this attack, they will probably vanish without a trace, not just from the hammer's blow but also from the explosion of the gunpowder.

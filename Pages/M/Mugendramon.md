@@ -1,0 +1,3 @@
+# Mugendramon
+
+The Digital World's strongest Digimon, whose body is 100% full metal. It was built by synthesizing the parts of many Cyborg Digimon, and it is thought that all of the Cyborg Digimon produced so far were merely prototypes for the completion of Mugendramon. Its power is at a level that would overwhelm other Digimon, and it possesses an intellect which boasts incomparable throughput, but it is a purely mechanical Digimon which does not share their self-will. Instead, someone planted a program containing evil intentions within the Digicore at the center of its body, and Mugendramon is supplied with infinite power from that malice-filled Digicore. Its Special Move is superdreadnought-class energy waves fired from its two cannons (∞ Cannon).

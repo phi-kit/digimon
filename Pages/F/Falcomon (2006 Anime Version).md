@@ -1,0 +1,3 @@
+# Falcomon (2006 Anime Version)
+
+A subspecies of Falcomon whose wings have developed to allow it to fly freely in the air, in contrast to normal Falcomon, who possess powerful leg strength. Despite its ability to fly, it seems to be obsessed with making its appearance from above by flying in on a kite, like a ninja. Its Special Moves are scratching the opponent with the claws on its wings (Scratch Smash), and repeatedly throwing 4-point shuriken made out of hardened feathers (Shuririnken). Furthermore, it also specialises in dropping small bombs from above while it is riding its kite (Uchitake Otoshi).

@@ -1,0 +1,3 @@
+# Meramon
+
+A Flame Digimon whose entire body is shrouded in crimson flames. As a Digimon generated from the defensive "Firewall" which prevents illegal entries from the Internet and the like, it possesses a violent temperament like the flames that envelop its body, and tries to incinerate everything it touches. Its fire power is stronger than those of the same species on File Island, and because taming this Digimon is extremely difficult, even if it's tamed, there's no telling when it will bare its fangs. Its Special Move is flaring up both of its arms, and knocking away the opponent (Burning Fist).

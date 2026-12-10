@@ -1,0 +1,3 @@
+# Piranimon
+
+A ferocious Aquatic Digimon that acts in large schools. The exoskeleton covering its head amplifies the power of its jaws so that it can reliably bring down the enemy with its sharp fangs. That power is said to rival that of a Mammon stomping. After it pulls its target underwater using its "Cruel Invite", where it impales them with its caudal fin, which is sharpened like a fish hook, it punctures the body of its prey with "Calamity Vise", in which it rapidly oscillates as it gnaws through them, killing them. Since it attacks a single Digimon in schools, not a scrap of data is left behind after it is assaulted by the Piranimon.

@@ -1,0 +1,3 @@
+# Paildramon
+
+A Dragon Man Digimon which Jogress-evolved from XV-mon and Stingmon. It has distinctively retained the components of its Dragon type base, and has acquired the power possessed by Dragons and impregnable defensive ability with the shell possessed by Insects. Even more than its power, it finishes off enemies with its keen movements. With deep, unquestioning loyalty, it is even willing to lay down it's life for its master. Its Signature Move is unleashing a rush with the Spikes extending from the shells on both of its arms (Esgrima). Its Special Move is an energy wave fired from the two organic cannons that are extended from its waist (Desperado Blaster).

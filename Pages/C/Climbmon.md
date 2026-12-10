@@ -1,0 +1,3 @@
+# Climbmon
+
+An Insect Digimon that evolved via bouldering course data. The pickaxes on its arms are used not only for piercing things such as cliffs, but also for tapping and driving the kunai-shaped pitons it carries in the underside of its wings into sturdy rocks. Skillfully using its pickaxes and pitons, it clings onto any dangerous spot, and moves quickly and brilliantly like a ninja. It specializes in ambush tactics where it creeps up stealthily on the enemy using its mimicry technique "Giton Isolation", in which it blends itself into its surroundings. Its Special Moves are a long-range attack in which it throws its pitons (Crack Haken), and spreading out its pickaxe arms and tearing the enemy to pieces while spinning (Dynamic Scyther).

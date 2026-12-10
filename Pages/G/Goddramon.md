@@ -1,0 +1,3 @@
+# Goddramon
+
+A God Dragon Digimon with six hardened wings and a body that shines gold. On its arm is the proof that it is a holy Digimon, and it is considered a kind of Holy-species Digimon from where it wears its Holy Ring. Goddramon is one of the "Four Great Dragons Digimon"; the four of them are Goddramon, Holydramon, Qinglongmon, and Megidramon. Also, the tiny dragon Digimon sealed within the vambrace on Goddramon's right hand is called "Amon of Red Flame", who governs over "Destruction", and the one sealed within the vambrace on its left hand is called "Umon of Blue Thunder", who governs over "Regeneration". to attack its opponents. Its Special Move is exploding its holy spirit, instantly mowing down the opponents in every direction (God Flame).

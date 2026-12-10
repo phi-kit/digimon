@@ -1,0 +1,3 @@
+# Flaremon
+
+Although its regal mane and imposing manner may be intimidating at first glance, this strong-willed Beast Man Digimon will brave any hardship for the sake of its comrades. Its Special Moves are concentrating flames and the spirit of a lion into its fist, and firing it as an energy wave in the shape of a lion (Gurenjūouha), as well as dishing out a mad flurry of grappling moves using its blazing punches and kicks to strike the enemy repeatedly (Kurenai Shishi no Mai). Not only that, it is able to unleash from its mouth together with a roar a purifying shockwave that burns everything down, disintegrating the enemy's data (Seisei no Houkou).

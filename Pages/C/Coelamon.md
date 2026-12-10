@@ -1,0 +1,3 @@
+# Coelamon
+
+An ancient fish Digimon that possesses gigantic claws and a hard outer skin. When the Computer Network was being repaired after being disrupted by a malicious hacker, this Digimon was discovered in the Net Ocean, and as its body structure is extremely primitive, it has fins that have developed like hands and feet. Based on this fact, it is conjectured that primeval Digimon that originated in the Net Ocean experienced many evolutions and took on terrestrial forms, and increased their numbers into various strains. Its Special Move is falling upon the opponent with its gigantic claws (Variable Darts).

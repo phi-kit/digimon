@@ -1,0 +1,3 @@
+# Gerbemon
+
+A trash can from a desktop computer which gained life and evolved into a Mutation Digimon. Unlike Scumon, which mutated from discarded scum data, this Digimon is the trash can itself. Until now garbage Digimon were said to be the absolute weakest, but with the arrival of Gerbemon that conventional wisdom will probably be reversed. Also, the trash can can act like a black hole, so that anything that is sucked into the trash can disappears from the Digital World without a trace. Its Special Move is a vile attack in which it fires from its bazooka, constructed from empty cans fastened together (Poop Bazooka).

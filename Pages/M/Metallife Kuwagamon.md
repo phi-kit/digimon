@@ -1,0 +1,3 @@
+# Metallife Kuwagamon
+
+A subspecies of Kuwagamon which rapidly boosted its offensive power by means of armification. It has also gained grappling ability due to the fact that its form has become humanoid, and as it has both a tough shell as well as nimble movements, it boasts top-class balance among Perfect Digimon. It is able to freely alter the trajectory of its "Homing Laser", a beam fired from the gun points equipped to the fingertips of its hands, at its own will, allowing the beam to avoid any kind of obstacle and hit the opponent dead on. Also, it demonstrates its power in close combat with its "Emit Blade", which emits a beam in the shape of a blade and slashes with it.

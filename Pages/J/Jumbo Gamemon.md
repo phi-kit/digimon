@@ -1,0 +1,3 @@
+# Jumbo Gamemon
+
+A gigantic Cyborg Digimon that added beam cannons to its entire body until the strength of its Metal Body's shell was compromised. Its Special Moves are extremely high-speed streams of water running through all of its mouth-cannons (Megaton Hydro Laser), and strafing with all of its beams cannons simultaneously (Jumbo Crater). In addition, because this technique covers 360°, a crater is left in the ground after the firing. It is a Special Move that definitely embodies "The best defense is a good offense." Also, it can retract its legs and fire beams backwards from both of its arms, accelerating it to perform a spinning charge at the opponent (Jumbo Jetter).

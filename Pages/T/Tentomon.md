@@ -1,0 +1,3 @@
+# Tentomon
+
+The original type of Insect Digimon who, although it has a hard shell, still has low aggression. It has one hard claw on each of its fore-legs, and four on each of its middle- and hind-legs, and in particular, the middle-legs are able to skillfully grasp objects just like a human hand. Although the other Insects at its evolution level only possess fighting spirit, it still retains its naturally friendly sentiments, and displays its carefree way of life by doing things like sniffing the scent of flowers and napping in the shade of a tree. Its Special Move, which it possesses just in case, is hurling static electricity that it amplified with its wings (Petit Thunder).

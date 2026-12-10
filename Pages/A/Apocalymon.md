@@ -1,0 +1,3 @@
+# Apocalymon
+
+A mysterious Digimon that appeared when negative thoughts gathered through dark power. None know its true identity, and whether this thing is a Digimon cannot be analyzed. Although the reason for its appearance is unconfirmed, it is thought that it seeks to purge the chaotic Digital World and return it to "Nothingness". According to one theory, there is a prophecy of Apocalymon's coming in a book of ancient prophecies. Its Special Move is generating an endlessly spreading darkness, which returns everything to "Nothingness" (Darkness Zone). It is said that those engulfed by this darkness lose their sense of orientation in every direction, and are annihilated.

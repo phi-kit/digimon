@@ -1,0 +1,3 @@
+# Cherubimon (Virtue)
+
+An Angel Digimon which has the appearance of a beast. It is one of the Three Archangel Digimon assigned the highest rank, just like the Seraph Digimon Seraphimon. Its primary duty is to defend the Digital World's "Kernel". Angel Digimon, which are positioned at the ultimate "Virtue", have the aspect of their being easily stained by its antithesis of "Vice" as a consequence of their extremity. It uses mighty lightning techniques, and their strike is thought to be divine punishment. Its Special Moves are firing a spear of lightning (Lightning Spear), and summoning a gigantic thundercloud, then loosing innumerable thunderbolts on the opponent (Heaven's Judgment).

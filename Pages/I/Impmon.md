@@ -1,0 +1,3 @@
+# Impmon
+
+A Child Digimon which has an appearance like a demon's child. It loves pranks, so it enjoys seeing the embarrassed appearances of its opponents. Also, it is said that when Impmon appears, electrical appliances temporarily go crazy, so an electronic image going out of order or ceasing to function might be because Impmon was pulling a prank. Although it is a Digimon that loves mischief and malice, it never toadies to the strong, but stands up to them with a strong attitude. However, the truth is that it has a lonely side. Its Signature Move is summoning elementals of flame and ice (Summon). Its Special Move is attacking the opponent with flames of darkness (Night of Fire).

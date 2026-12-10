@@ -1,0 +1,3 @@
+# Ancient Greymon
+
+Possessing the attribute of "Flame", it is one of the legendary Ten Warriors Digimon that saved the ancient Digital World. An Ultimate who existed only in the distant past, it is told that its strength surpasses that of current Ultimates, and it is certainly an "Ultimate" being. Ancient Greymon's abilities were later passed on to the "Dragon Digimon", such as the Greymon-species. It is said that in the previous crusade, it survived to the end alongside Ancient Garurumon, and sealed away Lucemon. Its Special Moves are gathering the spirit of the land and creating a tornado to swallow up the opponent and blow them away (Gaia Tornado), and inducing a super-detonation over the surrounding kilometers with an intense flash (Omega Burst).

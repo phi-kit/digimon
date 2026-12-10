@@ -1,0 +1,3 @@
+# Ancient Troiamon
+
+Possessing the attribute of "Wood", it is one of the legendary Ten Warriors Digimon that saved the ancient Digital World. An Ultimate who existed only in the distant past, it boasts of the greatest size among the Ancient Digimon. Various mechanisms are set within its body, and it displays tricky attacks and movements. Ancient Troiamon's abilities were later passed on to the "Plant Digimon". Its Special Moves are attacking by simultaneously operating every gimmick throughout its body (Epeius Gimmick), and shooting super-massive shells from the huge cannons in its mouth and chest (Surprise Cannon).

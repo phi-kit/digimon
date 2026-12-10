@@ -1,0 +1,3 @@
+# Tylomon
+
+An Armor-level Ocean Dragon Digimon that evolved through the power of the "Digimental of Sincerity". Because of its unique form, it holds the alias of "Jet Plane of the Deep" and has a fast moving speed underwater, and it even contends for first place with Metal Seadramon. Due to its extremely ferocious personality, those that enter its territory are attacked even if the opponent is larger than itself. It is able to distinguish scents over 1 km away underwater. Its Special Move is chasing and charging into the enemy like a homing torpedo (Torpedo Attack). You can never escape from this technique.

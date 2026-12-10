@@ -1,0 +1,3 @@
+# Big Mamemon
+
+A Mutation Digimon which exists as the boss of Mamemon, which hold the alias of "Smiley Bomber". As a matter of fact, it's suggested that it is an aggregation of Mamemon. Since normal Mamemon are the same size as Child Digimon, they possess a degree of power that couldn't even be imagined from their appearance, but as its name suggests, Big Mamemon is dozens or even hundreds of times the size of a Mamemon. However, the reason why a "Mamemon" is this size is still unclear. Its personality is extremely gentle, and it hates conflict and battle. It is always playing with its Mamemon followers. Its Special Move is using its Mamemon followers themselves as weapons (Big Smiley Bomber). It's rumored that after using this technique, its size gets smaller.

@@ -1,0 +1,3 @@
+# Boutmon
+
+A Digimon that evolved from the data of combat sports such as karate. It is a courteous sportsman who has learned the rules of every type of martial arts, and values ​​fighting in the game format its opponent wants. Although there is a wide variety of techniques used by Boutmon, nonexistent techniques like those in fighting games as well as sports show up from time to time. Its Special Moves are landing an axe kick into the opponent's skull with lightning (Raigekishou), and firing oversized energy shots from its held-out palms (Budenhadan). In addition, it dishes out a series of kicking and punching techniques without giving the opponent a chance to strike back (Jinrai Kaitengeki).

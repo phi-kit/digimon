@@ -1,0 +1,3 @@
+# Aquilamon
+
+A Giant Bird Digimon with two gigantic horns growing from its head. It is called the "Great Eagle of the Desert", and as it flies through the sky at Mach speed, it possesses the eye strength to locate the opponent from a very great distance. The horns on its head, when it glides from a great height and charges the opponent, exhibit an immense might. Although there are many Bird-species Digimon with brutal personalities, Aquilamon respects decorum, and unconditionally abides by the orders given by the master it has pledged allegiance to. Its Special Moves are charging the opponent from the sky (Glide Horn), and firing off ring-shaped beams with a roar similar to thunder (Blast Laser).

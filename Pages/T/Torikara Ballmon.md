@@ -1,0 +1,3 @@
+# Torikara Ballmon
+
+A Digimon born from deep-fried food recipe data. Because it flies while giving off a delicious, lingering aroma, it seems that if Torikara Ballmon is nearby, other Digimon around it will feel more hungry. When chased by hungry Digimon, it blows "Shokubutsusei no Awa" from its mouth to make them slippery and files away, leaving only its scent behind while hindering their movements.

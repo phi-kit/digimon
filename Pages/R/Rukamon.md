@@ -1,0 +1,3 @@
+# Rukamon
+
+A unique signal that originated within software for researching communication between different kinds of groups changed into a Digimon, as an Aquatic Mammal Digimon with a unique existence. Due to its habitat being limited to the sea, it became able to move about the sea at high speed. As expected from its appearance, it possesses advanced intelligence, but its form of thought is too complex for a normal person to understand. Although it is a species that doesn't like useless battles, It won't go easy against an opponent that comes and challenges it. Its Special Move is emitting the ultrasonic waves from its mouth that it uses to communicate, just at maximum power (Shaking Pulse).

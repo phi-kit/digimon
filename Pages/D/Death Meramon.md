@@ -1,0 +1,3 @@
+# Death Meramon
+
+An evolution of Meramon, this Digimon's body is cloaked in blue, high-temperature flames. The flames that arise from its body blaze brightly in blue, as these flames burn hotter than Meramon's. Its offensive and defensive abilities have risen considerably, which in conjunction with the strength of its flames, bestow upon this power-type Digimon tremendous destructive power. Although Flame Digimon tend to be weak against Aquatic and Ice-Snow type Digimon, fighting the strength of Death Meramon's flames with them is as futile as pouring water on a hot stone. Its Special Move is melting the heavy metal within its body, and spitting it out at the enemy (Heavy Metal Fire).

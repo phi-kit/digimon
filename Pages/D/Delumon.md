@@ -1,0 +1,3 @@
+# Delumon
+
+Even though it appears to be a Bird Digimon at first glance, it is a strange Digimon with verdant, lush vegetation growing from its back. Like Kiwimon, it possesses some of the characteristics of plants and is not able to fly. As its pride is quite high, it believes itself to be nobility, but it considers the fact that it cannot fly to be mortifying. However, even though this Digimon has only evolved to a Perfect, its combat ability is possessed of high merit. It boasts of the crown it wears on its head, and its beak that shines gold. Its Special Move is firing curious objects similar to eggs or nuts from the thicket on its back (Royal Nuts).

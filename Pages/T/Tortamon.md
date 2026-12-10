@@ -1,0 +1,3 @@
+# Tortamon
+
+A tortoise-type Digimon armed with a shell from which sharp blades grow. It is heavier than it looks, as both its shell and body have formed to be highly dense, such that it creates fierce tremors with every step it takes. Furthermore, it holds the alias "Noise Digimon" due to its shrill, metallic-sounding cry. While its usual walking movements are extremely slow, it can retract its limbs so that its body is in the shape of a disc and spin itself, allowing it to move at ten times its usual speed. Its Special Move is firing the blades on its shell as if they were multiple-warhead missiles (Shell Phalanx).

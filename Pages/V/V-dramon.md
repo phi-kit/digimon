@@ -1,0 +1,3 @@
+# V-dramon
+
+A mythical Ancient Species Digimon that, even with the vastness of the Digital World, is said to only exist on the Folder Continent. Its existence is extremely rare, and even on the Folder Continent, it is hardly encountered. Also, it is said that only one Digimon Tamer was able to tame V-dramon. With the exception of it becoming known as V-dramon due to the "V"-shaped pattern on its chest, its way of life is a mystery, but for some reason, it is always mistaken for a dog. While its attack power is exceptional even among Adults, if put into a predicament, it exhibits power that surpasses even that of Perfects. Its Special Move is a high-temperature heat ray spewed from its mouth (V Breath Arrow).

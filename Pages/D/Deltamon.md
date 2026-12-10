@@ -1,0 +1,3 @@
+# Deltamon
+
+A Composition Digimon fused from three Digimon. Although each of them had existed as separate Digimon, due to a computer running wild after it was struck by a storm's electromagnetic waves, they were forced to fuse by a computer bug. It is said that since this Digimon, which possesses three heads and two tails, specializes in tripartite attacks that capitalize on its body's traits, it is even able to fight against three Digimon as if they were one. However, because each of them was a fiendish Digimon, they are only of one mind on destruction, and are usually on bad terms with no spirit of cooperation. Its Special Moves are fusing and firing energy discharged from its three mouths (Triplex Force), and lunging with the Digimon on its left arm (Skull Fang).

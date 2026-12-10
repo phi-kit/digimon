@@ -1,0 +1,3 @@
+# Crys Paledramon
+
+A Dragon Man Digimon that only a select few Paledramon are said to be able to evolve into. Its developed icy shell has changed into armor that covers its entire body, drastically raising its defensive and offensive power. Thanks to the icicles mounted on its wings, it now remains unaffected, even when facing the hottest of Digimon. In addition, it can also control air currents due to the cold air it blasts from its thrusters, allowing it to fly at higher speeds even during snowstorms. Its Special Moves are tearing the enemy to pieces with the ice claws equipped to both of its arms, and then freezing their wounds (Frozen Claw), and generating a snowsquall which causes everything around it to be frozen in ice, including the enemy (Callous Dimension).

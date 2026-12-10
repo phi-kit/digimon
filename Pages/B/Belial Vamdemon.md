@@ -1,0 +1,3 @@
+# Belial Vamdemon
+
+A Demon Lord Digimon said to be Vamdemon's final form. Unlike Venom Vamdemon, which lost its intelligence by seeking too much power and was like a beast, it succeeded in surpassing Venom Vamdemon by harmonizing its intelligence alongside all of its other aspects. It possesses an inhumanly cruel personality, and is willing to do anything to achieve its own desires. The organic cannons on both its left and right shoulders, "Sodom" and "Gomorrah" respectively, leech off of it. Its Special Move is an extremely high-temperature beam that it fires from its shoulders, Sodom and Gomorrah (Pandemonium Flame).

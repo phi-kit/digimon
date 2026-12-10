@@ -1,0 +1,3 @@
+# Black Megalo Growmon
+
+A Perfect Cyborg Digimon that evolved from Black Growmon. Like Black Growmon, its Virus-species nature is expressed by its darker appearance, and it is called the "Black Destroyer Dragon". Its upper body has been metallized with the super-metal, "Chrome Digizoid", and it is able to take flight with the two vernier attached to its shoulders. Also, since the cable-like object extending from the back section is extensible, it can be used to impale the opponent. Its Signature Move is cutting the opponent to pieces with the "Pendulum Blades" on its arms (Double Edge). Its Special Move is an attack fired from both of the gunports on its chest that destroys the opponent on the atomic level (Atomic Blaster).

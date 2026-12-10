@@ -1,0 +1,3 @@
+# Imperialdramon(Paladin Mode)
+
+A form of the Ancient Dragon Warrior Digimon Imperialdramon: Fighter Mode that acquired the power of the holy knight Omegamon, powering up and changing form into a legendary holy knight (Paladin Mode). As the final, strongest form of Imperialdramon that was told of since ancient times, it descended in a time of great disruption in the ancient Digital World, and rescued the world from complete collapse. However, all of the details of that era are a mystery, and if research into Digimon and the Digital World progresses, it is likely that they will eventually be clarified. Its Special Move is cutting the opponent in two with a single stroke of its ultimate "Omega Blade" sword, resetting and clearing their configuration data.

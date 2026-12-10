@@ -1,0 +1,3 @@
+# Grand Locomon
+
+An Ultimate Vehicle-species Digimon that evolved from Locomon. It broke through the limits on the speeds sought by Locomon, and so it rushes about within the Network at super-speeds. It has an extremely strong competitive spirit and the personality of reckless types, and since its power is also incomparable, those who suffer Grand Locomon's assault are smashed to smithereens. Although Locomon was not able to run when there wasn’t any rails, when Grand Locomon is in a place where there aren't any rails, it is able to just produce rails to run on itself. Its Special Move is crashing into the opponent with its spiked wheel at speed (Destroyed Crash).

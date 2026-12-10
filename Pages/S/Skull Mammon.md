@@ -1,0 +1,3 @@
+# Skull Mammon
+
+An Undead Digimon that was a Mammon, revived from ancient times, that continued to battle with Virus-species Digimon, resulting in its whole body being eaten away by a virus, leaving nothing but bones. Its survival instinct as a Vaccine is strong even in death, and in order to continue battling, it has lost all emotion and intelligence aside from its resolve to exterminate Viruses. The Digicore shining within its chest is undamaged, so it is able to maintain its vital functions even though its body has become nothing but bones, but if the bare Digicore is struck, then Skull Mammon would probably be at the edge of death. Its Special Move is rapidly spinning and then hurling one of its vertebra (Spiral Bone).

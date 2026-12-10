@@ -1,0 +1,3 @@
+# DORUgamon
+
+A ferocious Beast Dragon Digimon that possesses the disposition of a beast and a dragon, it is such a heavyweight that most Digimon run away just at the sight of its shadow. Although it exhibits that ferocity of a wild beast when it comes to battles, it also has the intelligence of a dragon, and is usually very docile. Because it has an old-style Interface on its brow, it is presumed to be an evolution of a "Prototype Digimon". Its Special Move is firing a large iron sphere from its mouth, smashing the opponent (Power Metal). Its Signature Move is able to fire an iron sphere even while charging, although it's more powerful if it fires after standing still and accumulating power (Cannonball).

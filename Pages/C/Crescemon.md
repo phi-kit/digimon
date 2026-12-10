@@ -1,0 +1,3 @@
+# Crescemon
+
+A Demon Man Digimon with a flexible body, allowing it to perform nimble movements as it attacks its enemies. It excels in battling elegantly, and its power is said to double when it is exposed to moonlight. Its Special Move is entrancing the enemy with its dance-like steps, after which it finds an opening and slashes with the weapons, Nova Luna, that it wields in both hands (Lunatic Dance). It is also capable of combining its two Nova Luna weapons to transform it into a bowgun. It can use its weapon when in this form to perform two techniques: firing an arrow of ice (Ice Archery), and firing an arrow made from dark energy (Dark Archery).

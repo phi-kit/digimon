@@ -1,0 +1,3 @@
+# Cockatrimon
+
+A Giant Bird Digimon with two overdeveloped legs. Because it has continued to live on the ground for so long, it cannot fly through the air, and has evolved a body that is suited for land. For that reason, its body became even larger, and its leg strength has developed tremendously, as well. Parts of its wings have completely degenerated, and in battle, it spreads them wide with its tail to intimidate the opponent. Its disposition is violently ferocious, but in order to preserve its large build, it dislikes violent battles that consume its energy. Its Special Move is "Petra Fire". It is a terrifying technique that does not carbonize those who suffer the technique, but completely petrifies their body.

@@ -1,0 +1,3 @@
+# Penmon
+
+A Bird Digimon discovered within an Antarctic base's computer, it is similar to a penguin. Because it lives in an ice-covered region, it has a fault of being weak in the heat, but as it has an affable personality, it will follow after you with a waddling walk. Also, its wings have degenerated, and although it is unable to fly and its walking speed is slow, it is able to move with a speed of more than 60 kph by sliding across the ice on its belly. Also, in the water it is even able to swim using its small wings. Its Special Move "Mugen Binta" is a technique in which it approaches the opponent without them noticing, then uses its hands to slap them in the cheeks with vehement force.

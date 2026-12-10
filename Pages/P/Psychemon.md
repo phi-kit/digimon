@@ -1,0 +1,3 @@
+# Psychemon
+
+A Digimon characterized by its perturbing, flashy colors. It is said to be a variant of Gabumon. Although it has a personality that is as bright and showy as the colors on its body, it apparently turns cowardly when its fur pelt is removed, just like Gabumon. Its Special Moves are concentrating colorful electrical energy in primary colors, and causing it to explode in range of the enemy (Colorful Spark), and accumulating that same colorful electrical energy in its horn and releasing it (Hadehade Horn). Also, its "Genshoku no Mai", which utilizes the primary colors on its body to perform a peculiar dance, bewildering the enemy, is not something to be taken lightly.

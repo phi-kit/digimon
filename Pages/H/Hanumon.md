@@ -1,0 +1,3 @@
+# Hanumon
+
+A legendary Beast Man Digimon covered in golden-colored body fur. Although there have been many sightings of it reported in the Central Asian area of the Network, evidence proving its existence has not been found as of yet. It is extremely rare, and is said to be treated as a phantom Digimon by a group of people due to its exceptional skill in repelling malicious computer viruses and similar entities. There have also been rumors of it circling the Network at high speed while riding atop something resembling a cloud or puff of smoke. Its Special Move is further hardening its metallic body fur and shooting them out (Dohatsuten).

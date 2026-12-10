@@ -1,0 +1,3 @@
+# Terriermon
+
+With one horn growing from its head, it is a Digimon shrouded in mystery. It can be classified as a Beast Digimon from its body structure, but it's still not understood what kind of evolved form it will take on. Also, it is rumored that it is sometimes born with a twin. It's a very cute type of Digimon, and from its calm behavior it doesn't seem like a "Combat Species" Digimon, but in the case of battle, it shows that it is more powerful than it appears. Its Signature Move is generating a tiny tornado by spinning its ears like a propeller (Petit Twister). Its Special Move is spewing out a shot of superheated air (Blazing Fire). Also, it possesses a great power in the Unison Technique Double Typhoon that it performs with Lopmon, its twin.

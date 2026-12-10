@@ -1,0 +1,3 @@
+# Venom Vamdemon
+
+It is a demon beast that has the lower half of a beast and an upper half with a beetle-like shell, and is the true, evolved form of the king of darkness, Vamdemon. As Venom Vamdemon, who has unleashed its hidden power, it has nothing but omnicidal and destructive impulses, and Vamdemon, who originally maintained its gentlemanly conduct, reason, and intelligence, hates exposing its true, ugly form. Its Special Move is injecting a destructive computer virus within the body of the enemy Digimon, destroying all of their configuration data and terminating their functions (Venom Infuse).

@@ -1,0 +1,3 @@
+# Mega Seadramon
+
+Seadramon-species that survived the harsh environment of the Folder Continent area evolved into this form, in order to outlive others in the Digital World where the weak are food for the strong Its body became a size larger, the carapace covering its head got harder, and a lightning-shaped blade has grown on its calvaria. Its intelligence has developed more than the Seadramon-species, so it chases its opponent persistently, like a seeking torpedo, and reliably brings them down. Its Special Move is a powerful lightning strike fired from the blade on its calvaria (Thunder Javelin). There is a generator device equipped in the carapace on its head, in order to enable this Special Move.

@@ -1,0 +1,3 @@
+# Raremon
+
+An Undead Digimon whose muscles have all rotted away. It tried to extend its life by mechanizing its body, but it destabilized its body, and its configuration data has begun to break down. However, because it was given life by those machines, it will not die, and survives with this grotesque appearance. Because its body has broken down, its offensive power and mental capacity are nonexistent, and it acts on instinct. It gives off a foul stench from its entire body, so that Digimon up to the Child-level will simply run away, and will not be its opponent until they grow to the Adult-level.

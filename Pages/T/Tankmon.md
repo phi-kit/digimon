@@ -1,0 +1,3 @@
+# Tankmon
+
+A Cyborg Digimon which has the appearance of a tank. Tankmon holds the alias of "Mercenary Digimon", since it will assist both Vaccine and Virus Digimon if it becomes profitable to do so. With its heavyweight-power and the heavy artillery installed all throughout its body, it can pulverize the enemy into scrap without even turning to face them. As it is extremely fond of strife, it follows after conflicts wherever they occur. When this loner Digimon goes somewhere, the fighting there will never cease. Its Special Move is firing a super-powerful missile from the gun barrel on its head (Hyper Cannon).

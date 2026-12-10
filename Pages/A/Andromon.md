@@ -1,0 +1,3 @@
+# Andromon
+
+A human-type Cyborg Digimon. It possesses a fighting strength which can fell a Digimon below Perfect in a single blow. Andromon was developed as a prototype for Cyborg Digimon, and the mechanically-based Andromon and organically-based cyborg Boltmon were manufactured at the same time. This technology was appropriated for Metal Greymon and Megadramon. As a prototype Digimon it possesses neither will nor emotion, and it is faithful to its programmed behavior. It was upgraded with a program based on the data acquired from the Andromon of File Island, and the strength of that program varies. Its Special Move is a blade of energy which it fires from its arm module (Spiral Sword).

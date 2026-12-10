@@ -1,0 +1,3 @@
+# Lekismon
+
+A Beast Man Digimon that has gained astounding jumping ability, and uses its swift movements to toy with its enemies. Although its personality is as wavering as the phases of the moon, its appearance exudes a somewhat mystical air. Its Special Moves are creating hypnotic water bubbles from the "Moon Gloves" worn on its hands, and throwing them to lull the enemy to sleep (Moon Night Bomb), as well as pulling beautiful arrows of ice from the protrusions on its back and firing them (Tear Arrow). It also displays great strength with its "Moon Night Kick", where it leaps high into the air and performs a diving kick.

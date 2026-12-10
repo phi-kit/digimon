@@ -1,0 +1,3 @@
+# Machmon
+
+A Cyborg Digimon that yearns for speed. Dust clouds over barren plains are often caused by Machmon racing noisily. Despite its motorcycle-like appearance, it doesn't have a seat, and no one wants to ride it. However, it believes that it will eventually find a Digimon destined to ride it skillfully. It is a natural-born bōsōzoku who views anyone that travels at high speed as an enemy. Its Special Moves are tearing the enemy to pieces with the blades protruding from various parts (Full Throttle Edge), and indiscriminately shooting with the four gun muzzles mounted to the sides of its front wheel (Madness Fire).

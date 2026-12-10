@@ -1,0 +1,3 @@
+# Eosmon (Perfect)
+
+The form Adult-level Eosmon evolved into when a problem occurred as it was carrying out a mission. It deploys even more transparent panels, and has acquired high-speed movement with its enormous wings and high offensive power with its gigantic hands. In addition, it can also create illusions by using them as mirrors to bewilder the enemy. It transforms into its Beast Mode by rearranging its transparent panels, and attacks the enemy. Its Special Moves are crushing the enemy with its gigantic hands (Beat Press), unleashing an electric attack from its antennae (Hexa-thunder), and throwing the panel-shaped energy in its hands to slash the enemy (Cutting Edge).

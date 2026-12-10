@@ -1,0 +1,3 @@
+# Shoutmon (Star Sword)
+
+Starmon and the Pickmons' "Sword-union Mode". The saw-shaped blade is strong and boasts peerless firmness, so that it shreds the opponent when it cuts through them, inflicting massive damage. Because the wounds are completely ragged, it takes time for the opponent to recover from the damage of an ordinary attack, and they incur even greater damage. Also, because the united Pickmon can shift freely, it possesses not only firmness, but also a flexibility that allows it to bend like a willow branch and absorb impacts that are too strong. It can be said that the Star Sword has an appearance which embodies the strong ties of Starmon and the Pickmons' emotional bond.

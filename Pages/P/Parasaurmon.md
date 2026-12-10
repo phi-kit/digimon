@@ -1,0 +1,3 @@
+# Parasaurmon
+
+A gentle Dinosaur Digimon that lives in a warm climate. The fruit-like organs around its long neck sprinkle a sweet scent into its surroundings. This scent has the role of informing the herd of their position, and it seems that the scent differs slightly depending on the individual. It is often attacked by other Digimon that are drawn in by its scent, but it deprives invading enemies of their freedom with the numbing gas "Palsy Sweet" that it spews out of its mouth. In battle, it emits its "Wavy Oktavist", a super-low-pitched cry that crushes even rocks, at a loud volume, and engulfs several tens of meters around it in a whirlpool of destruction.

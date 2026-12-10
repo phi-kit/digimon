@@ -1,0 +1,3 @@
+# Noble Pumpmon
+
+The Ultimate of Pumpmon that took on a gentlemanly attire. Neither good nor evil, it maintains a neutral stance, and aims to bring smiles to all Digimon. With its cheerful personality and mischievous behavior, which it shows from time to time, it can easily get along with any Digimon, so there are no Digimon that treat Noble Pumpmon unkindly. It makes pumpkin dishes that everyone craves over using the "Wassamu Ring Jack" staff it holds in its hand, and serves them to the Digimon it has befriended. Its Special Moves are manifesting giant pumpkin-shaped bombs in the air and blowing up everything around it (Trick or Treat Wallace), and pouring a huge amount of pumpkin soup into the enemy's body and causing them to explode (Atlantic Dam).

@@ -1,0 +1,3 @@
+# Astamon
+
+Though it is a Perfect, it possesses power surpassing that of an Ultimate, and is a Prince of the Dark Area which governs a legion of Demon Digimon. It shows cruelty to its enemies and kindness to its friends, and because of that charisma it is expected to gain a considerable number of followers among Demon Digimon. The bullets fired from its prided machine gun, "Oro Salmón", possess their own will, and will definitely chase the opponent to the "end of hell". Its Special Moves are firing every single one of Oro Salmón's bullets (Hellfire), and a kick which unleashes all of its own pent-up dark Qi (Maverick).

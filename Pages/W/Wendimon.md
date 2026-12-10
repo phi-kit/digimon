@@ -1,0 +1,3 @@
+# Wendimon
+
+Lopmon underwent a "Dark Evolution" due to anger and hatred, becoming a brutal Beast Man Digimon. It is not completely "evil", and deep within its heart it possesses the gentle side it had while it was Lopmon. However, its "warmth" can be broken by the power of its anger, so that it runs the whole gamut of destruction. Also, it has the ability to manipulate time and space, and is able to warp by passing through other dimensions, as well as to create a special space. Its Special Moves are destroying even rocks with a shock wave (Destroyed Voice), and swinging both of its arms like clubs (Club Arm).

@@ -1,0 +1,3 @@
+# Plotmon
+
+A Holy-species Digimon child characterized by its lop ears. Because it is still very young, it is unable to manifest its holy powers, and isn't even aware of its own mission. For that reason it is naturally insecure, so it can become either good or evil. However, the time will come someday when Plotmon, who was born as a Holy-species Digimon, will awaken to its mission as one of the "Virus Busters". Also, Plotmon is an experimental Digimon that was created by Digimon researchers, and because it was made to imitate the pets that live with humans, it has an appearance close to that of a real animal. With its Special Move "Puppy Howling", a super-high pitched bark, it completely paralyzes the opponent.

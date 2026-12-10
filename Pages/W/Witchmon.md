@@ -1,0 +1,3 @@
+# Witchmon
+
+A Digimon which has the appearance of a witch, it came along from "Witchelny", the Digital World of another dimension, in pursuit of its rival, Wizarmon. In its native Witchelny it mastered the sorcery (high-level programming language) of wind and water, and in order to gain an advantage on Wizarmon, who aims to become a great wizard, it followed and diligently trains in this Digital World. It's a little cruel, it has great pride, and it despises customs and rules. Its Special Moves are a sharp wind carrying magical power (Baluluna Gale), and the extremely high water pressure of its "Aquary Pressure", enough to penetrate steel.

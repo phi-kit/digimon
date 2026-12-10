@@ -1,0 +1,3 @@
+# Megadramon
+
+A dark dragon Digimon that is said to boast the strongest, wickedest power among Dragon-type Cyborg Digimon of the Perfect level. As a Digimon that was artificially remodeled by someone, it was programmed to destroy everything. It can definitely be said that its existence is the epitome of a computer virus. It can easily penetrate Computer Networks protected by strong security, and can very easily destroy and then completely reformat the host computer. Its Special Moves are firing countless organic missiles from both of its arms (Genocide Attack), and an attack that is able to cut any material to pieces (Ultimate Slicer).

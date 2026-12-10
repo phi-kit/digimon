@@ -1,0 +1,3 @@
+# Rapidmon Perfect
+
+A Cyborg Digimon, evolved from Galgomon. It holds the alias of "Keen Hound", and it reliably brings down the opponent with movements near the speed of light. Also, it freely uses its gigantic ears as radar, can act even in the dark, and is also able to detect the existence of distant enemies. The silhouette of its body makes you think of a shaved poodle. During battle its neck protector shuts. Its Special Moves are rapid-firing homing missiles from both of its arms and the revolver equipped to its back (Rapid Fire), and firing a beam from its whole body that completely disassembles the opponent's data (Golden Triangle).

@@ -1,0 +1,3 @@
+# Andiramon
+
+A Perfect Digimon which has the appearance of the "Rabbit" from among the twelve holy beasts of oriental legends. It is able to freely manipulate the "qi" flowing within its body, allowing it to interact with softness as well as hardness, so that at times it moves flexibly as if it were flowing, and at other times it unleashes heavy blows like iron. Its Signature Move is recovering from any kind of damage in an instant (Meditation Cure). Its Special Move is hardening its body tissue to the level of Chrome Digizoid by liberating all of the energy within its body, then unleashing a mighty blow (Mantra Chant).

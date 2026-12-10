@@ -1,0 +1,3 @@
+# Triceramon
+
+A bipedal Ceratopsian Digimon with the appearance of the Triceratops, whose offensive ability competes for first or second among herbivorous dinosaur types. The sturdiness of its skin is top class among organic Digimon. The two horns growing from its brow are super-sturdy, just like its skin, and are far harder than that of Monochromon. It normally has a gentle personality. However, its ordinarily sluggish movements belie the offensive power of its charging attacks, which are capable of obliterating even the sturdy-bodied Mineral-species Digimon. Its Special Move is charging at the opponent with the two horns on its brow and the horn on its snout (Tri Horn Attack).

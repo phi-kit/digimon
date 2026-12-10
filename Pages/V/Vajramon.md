@@ -1,0 +1,3 @@
+# Vajramon
+
+One of the "Deva Digimon", it is a Perfect Digimon with a form resembling the Ox. As a follower of the Four Holy Beasts Digimon Xuanwumon, it is a seeker of truth who is aiming for detachment from material and emotional concerns. Its warrior-like personality values honor, and loathes cowardice and effeminacy. With the most well-tempered physical strength among the Deva, it can easily wield its giant twin Bǎo Jiàn that it carries on its waist. Its Special Move is using its forefeet and upper body to strike the ground with its twin Bǎo Jiàn, generating fissures that extend up to 50 m before it (Rodha). Rocks are also hurled out from the shock waves as they erupt from underground, inflicting damage on those nearby.

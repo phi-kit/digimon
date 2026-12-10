@@ -1,0 +1,3 @@
+# Marin Chimairamon
+
+A Composite Digimon that was created by putting together the parts of various Aquatic Digimon. It is thought to have been produced using the same technology as Chimairamon, but other than that, it is a complete mystery. It appears out of nowhere like a gust of wind, bringing devastation to ecosystems with its terrifying destructive impulses, and then disappears somewhere else. Its Special Moves are generating a large whirlpool by rapidly spinning its whole body (Poseidon Vortex), and vaporizing its surroundings with a massive amount of energy released from the tip of its horn (Aqua Viper).

@@ -1,0 +1,3 @@
+# Prince Mamemon
+
+Having taken in data on the Net concerning a royal family, it is a prince of the Mamemon world. Partnering with King Etemon, it plays the part of a mock royal family of the Digital World, and that's why it looks so gorgeous. Although its personality isn't awful, it was incited by King Etemon and is convinced that it truly is a member of the royal family, and the embarrassing thing is that it considers even the "Royal Knights" to be its subordinates. Its Special Move is unleashing an intense headbutt without breaking its smile (Smiley Warhead). Despite its appearance, the part that it boasts is its tremendous destructive power, since it is an Ultimate, after all.

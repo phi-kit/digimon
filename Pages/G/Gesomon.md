@@ -1,0 +1,3 @@
+# Gesomon
+
+A Digimon which has the shape of a squid and inhabits the depths of the Net Ocean. Although it is feared as the "White Demon of the Depths", it is highly intelligent and will not harm Digimon outside of its territory. However, if they seem to cross into its territory even for a moment, it will attack them like a fierce, raging god. Its attack style specializes in "Hit and Away", in which it inflicts a single blow as it withdraws from the spot. Its Special Moves are a barrage of attacks that capitalizes on its many legs (Devil Bashing), and powerful squid ink that will completely numb the opponent's vision for a long time if they get hit by it (Deadly Shade).

@@ -1,0 +1,3 @@
+# Dark Tyranomon
+
+A Dinosaur Digimon whose body was corroded by a vicious computer virus. Although it was originally a Tyranomon-species Digimon, it was infected by a vicious computer virus, causing a bug in its flesh's configuration data and transforming it into a frenzied Digimon. Its body turned black, its arms grew sturdier than Tyranomon's, and its offensive power grew. It identifies anything reflected in its eyes as an enemy and starts attacking, becoming completely frenzied. With its Special Move "Fire Blast", a super-powerful jet of flames, it transforms all of its surroundings into a sea of flames.

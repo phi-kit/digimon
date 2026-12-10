@@ -1,0 +1,3 @@
+# Herakle Kabuterimon
+
+An Ultimate Insect Digimon that evolved with the data of Kabuterimon- and Kuwagamon-species Digimon. It has a gigantic horn and scissors, and it can be said that its form perfectly compensates for the weaknesses of those two types of Digimon, which had opposing natures. Its body shines gold, and it has regained and strengthened the flying ability which Atlur Kabuterimon had lost, so it rushes about the Digital World at supersonic speed. Having now accomplished this Ultimate evolution, there are probably few beings who can rival Herakle Kabuterimon. Its Special Move is an enhanced version of "Mega Blaster" (Giga Blaster). There isn't anyone who won't be annihilated by this technique.

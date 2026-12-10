@@ -1,0 +1,3 @@
+# Shakkoumon
+
+A Mutation Digimon which Jogress-evolved from Ankylomon and Angemon. It possesses white wings on its body, which shines silver, and according to one theory it is an Angel Digimon which descended to the ancient Digital World. It can rotate its neck and torso 360°, allowing it to attack facing every direction. As its face is expressionless it is difficult to determine what it's thinking, so some observers find it eerie, but its personality is exceedingly gentle. Its Signature Move is firing from its waist (Nigimitama). Its Special Move is a red laser beam radiated from both of its eyes (Aramitama), and it is said that this beam can reach 100000°C at its focal point.

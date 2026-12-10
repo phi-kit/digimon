@@ -1,0 +1,3 @@
+# Imperialdramon(Fighter Mode)
+
+A form of the Ancient Dragon Digimon Imperialdramon: Dragon Mode that liberated all of its power, changing form into the legendary Fighter Mode. It is an ultimate Digimon that acquired a great intellect by changing from the difficult-to-control Dragon Mode to a human form. It is said that the power to destroy a planet dwells in its attacks. Its Special Moves are the "Positron Laser" equipped to its right arm, and inserting the Positron Laser into the dragon-face on its chest, then emitting all of its body's energy as a destructive energy wave (Giga Death). Its power is ten times that of Dragon Mode's "Mega Death". Also, when it awakens to perfect justice, it is able to transform into an even further Mode.

@@ -1,0 +1,3 @@
+# Dogmon
+
+A Puppet Digimon that was produced from an American cartoon TV database. Because its body is very soft and strong, and can expand and contract like rubber, it completely absorbs every attack. Although its appearance gives off the impression that it is very dangerous, it is a harmless Digimon with no malice or aggression. Its Signature Move is inflicting damage to the opponent's sense of hearing with a great howl, making them lose their fighting spirit (Distem Howling). Its Special Move "Ultra Kamitsuku" is an intense technique in which it snaps at them with its sharp fangs. Dogmon was adopted from a winning Digimon entry in the "Digimon Web Dot-art Contest" which belonged to Mr. Keiichi Higuchi from Hyōgo prefecture.

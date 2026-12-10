@@ -1,0 +1,3 @@
+# Marin Angemon
+
+A rarely-sighted Fairy Digimon that inhabits the Net Ocean. Although it possesses the name "Angemon", biologically, it is actually of a completely different family from the Angemon-species. The ring worn around Marin Angemon's neck is called a Holy Ring, and it is thought that there is some sort of connection between the ring and holy Digimon as Digimon such as Tailmon or Angewomon have been observed wearing the ring. The letters engraved on the ring have yet to be deciphered at present. Although it generally dislikes combat, its Special Move "Ocean Love" makes all of its opponents lose their fighting spirit, allowing it to attain victory as a result.

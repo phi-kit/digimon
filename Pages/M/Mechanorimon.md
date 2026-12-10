@@ -1,0 +1,3 @@
+# Mechanorimon
+
+It is a Powered Suit Digimon used exclusively by tiny Digimon, and is the first Vehicle Digimon in the Digital World. It is a unique Digimon that is unable to move on its own and is incapable of action unless it is being piloted by another Digimon. Considering its Virus attribute, the pilot Digimon can probably be considered a Virus attribute, too. It is a Digimon that is still in development, and if it is overworked then its computer kernel (Digicore) will totally overheat. Its Special Moves are a mechanically powered, explosive corkscrew punch (Gyro Break), and an attack beamed from the linear lens embedded in its torso (Twinkle Beam). The opponents who suffer this lose control of their body.

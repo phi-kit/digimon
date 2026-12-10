@@ -1,0 +1,3 @@
+# Bulkmon
+
+A Digimon that evolved via the data of a body composition monitor​ that measures muscle mass. It has a bellicose personality, and the power brought about by its unnaturally well-developed upper body muscles is top-class even among Adult Digimon. Its reaction speed is extremely high despite its large size, and it overwhelms its enemies with its tremendous power and speed. It is a hard worker, always continuing its training when it is not eating or sleeping. Its Special Move is sending the enemy flying with a blow from its electricity-laced fist (Electrical Fist). To deal with opponents that refuse to come closer, it unleashes an electric attack by discharging the electrical energy stored in its horn (Thunder Dread).

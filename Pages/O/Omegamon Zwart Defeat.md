@@ -1,0 +1,3 @@
+# Omegamon Zwart Defeat
+
+A form of Omegamon Zwart that was injected with a virus program by someone and turned into a berserker. It views all Digimon that move into its field of vision as menacing enemies, and anyone who approaches it is attacked without mercy. The raging virus program and lingering vaccine program within its body clash with each other, causing it to become unstable, and so its wounded body continues to run wild and tire without ever recovering. Occasionally, it will restrict using both of its weapons in order to suppress any damage the instant the vaccine program pushes back and it regains its sense of self.

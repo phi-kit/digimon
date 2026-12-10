@@ -1,0 +1,3 @@
+# Nohemon
+
+An Armor-level Puppet Digimon that evolved through the power of the "Digimental of Purity". It is a Digimon that has a scarecrow-like appearance, but in actuality, the crow on its right arm is its true form. Due to the crow's psychic abilities, it skillfully manipulates the scarecrow, bewildering the enemy. Since its true form is a cunning crow, telling lies and exaggerated things is its specialty, but it is also an expert archer who never misses. Its Special Move is the crow, its true form, causing the opponent to completely lose their fighting spirit using its derisive way with words and laughter (Derision Crow).

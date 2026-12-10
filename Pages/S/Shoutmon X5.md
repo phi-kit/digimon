@@ -1,0 +1,3 @@
+# Shoutmon X5
+
+The "Finalist Mode", born when the hearts of five Digimon came together. It is a form of the "Victory Mode", who primarily specializes in ground battles, that obtained the power of flight as the ultimate power-up. Its "Meteor Buster Attack", in which it runs up to the stratosphere, then becomes a meteorite and rams into the opponent, carves out a giant crater in not just the opponent, but also in the land around them for several hundred meters. Also, its "Meteor Impact", in which it concentrates all of its energy into its arm, then releases it as it rams into the opponent from close range, is a Special Move that reliably brings down the opponent.

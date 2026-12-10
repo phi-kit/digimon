@@ -1,0 +1,3 @@
+# Were Garurumon(Sagittarius Mode)
+
+A form that acquired "Sagittarius", mobility equipment that makes up for the agility that it lost when it evolved from Garurumon. It has gained firepower, in addition to high-speed movement and the ability to fly thanks to the Sagittarius' booster function. Its loyal personality remains unchanged, and it has developed into a more reliable battlefield professional that will rescues its master in any predicament. Its Special Moves are luring its targets into battle situations it excels at with its "Kaus-slugger", in which the sharp blades emitted from the Sagittarius head towards the enemy as they form an arc, and "Alnas Shot", a double laser cannon that accurately picks off their vitals.

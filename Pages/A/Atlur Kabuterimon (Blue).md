@@ -1,0 +1,3 @@
+# Atlur Kabuterimon (Blue)
+
+An evolution of Kabuterimon that was discovered within the tropical region of the Net Area. It is almost 1.5 times Kabuterimon's size, and is quite large among Insect Digimon. While its flight abilities have regressed to a certain extent, the strength of its horn, which is its main weapon, has soared. Also, muscular tissues have appeared on the base of its forelimbs, so its grappling ability has also improved. Its behavior, with the exception of its survival instincts, has been observed to consist of protecting the weak, and there are even times when its behavior has appeared knight-like. Its Special Move is stabbing the opponent with its gigantic horn (Horn Buster).

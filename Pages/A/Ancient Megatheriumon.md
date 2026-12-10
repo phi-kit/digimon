@@ -1,0 +1,3 @@
+# Ancient Megatheriumon
+
+Possessing the attribute of "Ice", it is one of the legendary Ten Warriors Digimon that saved the ancient Digital World. An Ultimate who existed only in the distant past, it is said that the power and bravery it possesses can adapt even to the intense cold of the freezing tundra. With an attack of absolute zero it suspends the atomic movement of every object, and it easily destroys even the eternally frozen gigantic icebergs. Ancient Megatheriumon's abilities were later passed on to the "Mammal" and "Ice-Snow Digimon". Its Special Moves are a super-blizzard at absolute zero (Freezing Blizzard), and a super-charge which can even destroy a gigantic iceberg (Great Snowplow).

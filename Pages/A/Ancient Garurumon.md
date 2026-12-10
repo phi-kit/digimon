@@ -1,0 +1,3 @@
+# Ancient Garurumon
+
+Possessing the attribute of "Light", it is one of the legendary Ten Warriors Digimon that saved the ancient Digital World. An Ultimate who existed only in the distant past, it is called the "Supreme Shining Beast". Ancient Garurumon's abilities were later passed on to the "Beast Digimon". It is said that in the previous crusade, it survived to the end alongside Ancient Greymon, and sealed away Lucemon. Its Special Moves are brandishing its two greatswords with a dazzling brilliance and cutting the opponent to pieces (Sharpness Claymore), and completely halting the movement of electrons with super-cold air at absolute zero and a super-ray of light (Absolute Zero).

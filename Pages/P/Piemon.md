@@ -1,0 +1,3 @@
+# Piemon
+
+A strange-looking and elusive Demon Man Digimon that is completely shrouded in mystery. Demon Man Digimon have many mysterious qualities, and since Demon- and Undead-species are basically beings from another dimension, their true forms are not totally understood. Why it appeared, and the purpose of its existence are also unclear; there are currently no means of clarifying those questions. However, its strength is without equal, and if you happen to stumble across Piemon, you probably won't be able to do anything but curse your fate. Its Special Move is an inescapable technique in which it teleports the four swords that pierce the "Magic Box" on its back, causing them to skewer the opponent in the following instant (Trump Sword).

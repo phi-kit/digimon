@@ -1,0 +1,3 @@
+# Clockmon
+
+The protector of time that governs the computer's timer. It manages the "Time" and "Space" of all computers and networks, and if it is between 1900 and 1999, it is able to freely advance and rewind time. Because it possesses an extremely dangerous, terrifying ability, it always maintains a neutral standpoint, and doesn't participate in the conflict between Vaccines and Viruses. For that reason, it is said that if it ever tilts toward either side of the balance, the Digital World will collapse. Its Special Move is destroying the "time" flowing through the opponent's body (Chrono Breaker). It is impossible for a Digimon whose "time" was frozen with this attack to recover.

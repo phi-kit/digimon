@@ -1,0 +1,3 @@
+# Archnemon
+
+A Demon Beast Digimon which has the appearance of the "Queen of Spiders" of Greek mythology. As the queen who presides over all Dokugumon, it is a highly intelligent and extremely cunning Digimon. It is skilled at transforming into a human-like appearance, getting the opponent to let down their guard so that it can approach and completely devour them. Also, because of its extremely short temper and ferocious personality, many Digimon are afraid of it. Its Special Moves are chopping up the opponent with razor-sharp wires (Spider Thread), and attacking the opponent with the countless carnivorous Dokugumon hidden in its abdomen (Predation Spider).

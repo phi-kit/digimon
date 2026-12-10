@@ -1,0 +1,3 @@
+# Metal Greymon (2010 Anime Version)
+
+The "Tactical-enhancement Mode", which possesses Mail Birdramon's armor on top of Greymon's power, is a form that was strengthened without hindering the fighting strength of Greymon, who specialized in close-combat fighting. As its "Trident Arm" is a technique that was enhanced exceptionally in offensive ability by adding extreme high-temperature claws on top of Greymon's already mighty power, and its "Giga Destroyer" is an annihilation technique in which it irradiates extremely high-energy, homing laser beams at all opponents in its surroundings, it has been strengthened from a Greymon that excelled in one-to-one battles to one that could fight one-to-many.

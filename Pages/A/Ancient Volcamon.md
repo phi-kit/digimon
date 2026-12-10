@@ -1,0 +1,3 @@
+# Ancient Volcamon
+
+Possessing the attribute of "Earth", it is one of the legendary Ten Warriors Digimon that saved the ancient Digital World. An Ultimate who existed only in the distant past, it has the most power among the Ancient Digimon. There is always high temperature magma welling up inside its body, which becomes the source of its mighty power. Ancient Volcamon's abilities were later passed on to the "Ore" and "Mineral" types of Rock-species Digimon. Its Special Moves are detonating the volcano on its back, and performing a super-strong lariat with this propulsion (Atomic Bomber), and generating antimatter within its body, carrying out a super-detonation comparable to a tiny Big Bang (Supernova).

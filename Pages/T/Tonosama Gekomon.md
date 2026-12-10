@@ -1,0 +1,3 @@
+# Tonosama Gekomon
+
+An upgraded version of Gekomon with an antenna resembling the chonmage of a feudal lord. The upgrade is said to have first occurred in a karaoke grading system. It plays a melody from the two horns extending from its shoulders, and its singing voice, which is several octaves below that of Gekomon's, imparts a feeling of a lordly air of superiority (?). Its Special Move is causing the enemy's configuration data to vibrate using the ultra-low frequency waves from its vocals and horns, destroying them (Kobushi Tone). However, depending on the opponent, their physical condition may end up improving due to the low frequency waves.
