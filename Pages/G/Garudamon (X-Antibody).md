@@ -1,3 +1,13 @@
 # Garudamon (X-Antibody)
 
 A Bird Man Digimon that has gigantic talons and wings that let it dance freely through the sky. Garudamon honors justice and order, and is a guardian deity of the land and wind that loves nature. Its intelligence and combat ability are the highest among Bird Digimon, and it is admired due to it being said that only chosen Digimon can evolve to it. It is thought that if the order of the Digital World is disturbed, it will suddenly appear out of nowhere, and quell the source of the unrest. Also, it is matchless friends with the hero Leomon, who possesses the same will. Its Special Move is unleashing a vacuum blade at super-speed, chopping up the opponent (Shadow Wing). Because of the speed of Shadow Wing's residue, its true shape cannot be confirmed, and it can only be seen as a silhouette shaped like a black bird. The effect on Garudamon's Digicore due to the X-Antibody As a result of the noble spiritual training it underwent in hopes of deepening its connection to nature, it gained an insight into justice and evil. This ability allows it to never overlook evil beings from afar, and swoop down from the sky to the ground at super-speed to deal a crushing blow when facing evil. With its superhuman strength, which lets it easily wield its gigantic totem pole "Great Spirit", a symbol of its love for nature, it fights for other Digimon by turning into a fierce god in order to protect nature.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Garudamon (X-Antibody) can evolve from Birdramon, Meramon (with or without Gargomon), Garurumon, Garudamon (with or without X-Antibody), Hanumon (with Pteranomon or Pteranomon X-Antibody), Kiwimon, Aquilamon, Gargomon (with or without Meramon), Pegasmon, Pteranomon (with Hanumon), Dobermon, Gryzmon, Leomon (X-Antibody), Tobucatmon (with Ginryumon), Waspmon (with Raptordramon), Pteranomon (X-Antibody) (Jogress with or without Hanumon), Raptordramon (with Waspmon), Ginryumon (with Tobucatmon), Jazardmon, and Siesamon (X-Antibody).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Garudamon (X-Antibody) can evolve into Metal Etemon, Demon, Griffomon, Hououmon (with or without Holy Angemon or Holy Angemon: Priest Mode), Baihumon, Crossmon (with or without Angewomon), Valkyrimon (with Silphymon), Xuanwumon, Zhuqiaomon (with or without Any Perfect Digimon), Fujinmon, EBEmon (X-Antibody), Gaioumon, Metal Garurumon (X-Antibody), Tiger Vespamon, Holydramon (X-Antibody), Hououmon (X-Antibody), Mercurymon, Omegamon (X-Antibody), Ornismon, Ravmon, and Valdurmon.

@@ -1,3 +1,13 @@
 # Woodmon
 
 A Plant Digimon with the appearance of a large, withered tree. It usually disguises itself as an ordinary tree, and lives by grabbing Digimon that pass by and draining their energy. In addition, it is able to move about using its root-like feet. It has a frenzied personality, and never stops attacking once it is angered. Although its defense is high due to its hard trunk, it is vulnerable to fire, and is very poor against Flame-species Digimon like Meramon and Birdramon, which it regards as enemies. Its Special Move is extending its branch-shaped arms and stabbing the enemy, completely draining them of their energy (Branch Drain).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Woodmon can evolve from Elecmon, Palmon, Tentomon, Piyomon, Alraumon, Dokunemon, Floramon, Mushmon, Snow Goburimon, Budmon (Warp Evolution), Elecmon (Violet), Gizamon, Goburimon, Hawkmon, Lalamon, Palmon (X-Antibody), Renamon, V-mon, and Wormmon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Woodmon can evolve into Mamemon, Mega Seadramon, Okuwamon, Tonosama Gekomon (with Gekomon, Kuwagamon, Monochromon, or Starmon), Blossomon, Delumon (with or without Diatrymon, V-dramon, V-dramon Black, certain Digimon from the Pendulum Ver.20th series, or any Vaccine Adult Digimon from the Digimon Pendulum), Aero V-dramon (with V-dramon or XV-mon), Algomon (Perfect), Anomalocarimon (with certain Digimon of the Pendulum series), Astamon (with Mad Leomon or Shadramon), Asuramon (with Igamon), Beowolfmon (with Growmon), Big Mamemon (with Greymon or Revolmon), Dagomon (with certain Digimon of the Pendulum series), Dark Knightmon (with Porcupamon), Etemon (with Bao Hackmon or Zubaeagermon), Fantomon (with Bakemon, Meramon, or Wizarmon), Gerbemon (with or without Togemon, Togemon X-Antibody, or certain Digimon from the Pendulum series), Groundramon (with Devidramon), Hangyomon (with certain Digimon of the Pendulum series), Jyureimon (with or without Vegiemon and Togemon or Kiwimon), Lady Devimon (with Devimon), Lilamon, Maildramon, Megadramon (with Coredramon Green), Megalo Growmon (with Arresterdramon or Reppamon), Metal Mamemon (with Garurumon, Greymon, Angemon, Leomon, or Tailmon), Piccolomon (with or without certain Digimon of the Pendulum series), Pumpmon (with or without Garurumon or Hanumon), Savior Hackmon (with Targetmon), Shoutmon X7(Superior Mode) (with Every Digimon from the Digital World), Taomon, Vamdemon (with Dokugumon), and Waru Monzaemon (with Mechanorimon, Guardromon, Tankmon, Clockmon, or Thunderballmon).

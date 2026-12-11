@@ -1,3 +1,13 @@
 # Taomon
 
 Versed in Onmyoudou, it is an onmyouji Digimon that freely uses every technique in battle. Its faculty with magic is particularly high, and attacks with talismans and spells are its forte. Also, it is a master of concealed weapons, and hides various weapons up its sleeves. It doesn't talk very much due to its extreme reticence, and it is a being that lives and lurks within the darkness. Also, it is able to turn its talismans into shikigami and command them. Its Signature Move is wreathing its talismans around the opponent's body, then detonating them (Kofūsatsu). Its Special Move "Bonhitsusen" is chanting an incantation while painting the Sanskrit character "Hūṃ" in the air with its gigantic brush, then hurling it at the opponent. An opponent that is hit with Bonhitsusen gets caught in a gigantic explosion and is annihilated. It shouts "Bon-Hitsu-Sen" as it paints the Sanskrit character.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Taomon can evolve from Angemon, Birdramon, Centalmon, Leomon, Woodmon, Hanumon (with or without Kyubimon), Ice Devimon (with a Free Attribute Adult Digimon from the Vital Bracelet Digital Monster), Chrysalimon, Lynxmon, Nefertimon, Tocanmon, Prairiemon, Rinkmon, Garurumon (Black), Fairimon, Gaogamon, Kyubimon (with or without Hanumon or a Vaccine, Virus or Free Attribute Adult Digimon from the Vital Bracelet Digital Monster), Kyubimon (Silver), Lekismon, Lopmon (with Warp Evolution), Nefertimon (X-Antibody), Siesamon, and Youkomon (with or without a Free Attribute Adult Digimon from the Vital Bracelet Digital Monster).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Taomon can evolve into Saber Leomon, Boltmon, Hououmon (with or without Holy Angemon), Valkyrimon, Pharaohmon (with Lynxmon), Anubimon, Ofanimon (with Silphymon), Arresterdramon, Bancho Leomon, Barbamon, Chronomon Holy Mode (with Butenmon and Sinduramon), Dianamon (with or without Crescemon and Bastemon), Dinotigermon, Kuzuhamon (with or without Karatenmon or a Vaccine Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Kuzuhamon(Miko Mode) (with or without a Vaccine or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Parasimon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Ravmon (with Yatagaramon 2006 Anime Version, Karatenmon and Cyberdramon), Sakuyamon (with or without Renamon and Kabukimon or a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Sakuyamon (X-Antibody), Sakuyamon(Miko Mode) (with or without a Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), and Gulfmon.

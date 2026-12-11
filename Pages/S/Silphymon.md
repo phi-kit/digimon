@@ -1,3 +1,13 @@
 # Silphymon
 
 A Beast Man Digimon which Jogress-evolved from Aquilamon and Tailmon. It possesses tenacious leg strength, and its leaping power is said to reach great heights. Also, it is able to fly about by spreading both of its arms and soaring like a glider after leaping high into the sky. Because it processes the information detected by the radar on its ears as images, and transmits it to the head-mounted display equipped to its head, it is able to accurately find the opponent regardless of day and night. Its Special Moves are firing off energy shots while extending both of its arms ahead of itself (Top Gun), and gliding at super-speed from the sky above to crash a shock wave into the opponent (Dual Sonic).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Silphymon can evolve from Airdramon, Birdramon (with Cockatrimon), Angewomon (with Aquilamon), Cockatrimon (with Birdramon), Leomon (with Hanumon), Tailmon (with or without Aquilamon), Wizarmon (with V-mon, Nefertimon, or Nefertimon X-Antibody), Hanumon (with Leomon or Leomon X-Antibody), Ice Devimon, Aquilamon (with or without Tailmon, Tailmon X-Antibody or Angewomon), Maildramon (with Witchmon), Nefertimon (with or without Wizarmon or Airdramon), V-mon (with Wizarmon), Witchmon (with Maildramon), Yaksamon, Blade Kuwagamon (with Sealsdramon), Darcmon (with XV-mon or Aquilamon), Leomon (X-Antibody) (with Hanumon), Lopmon (with Warp Evolution), Meicoomon, Nefertimon (X-Antibody) (with or without Wizarmon or Airdramon), Sealsdramon (with Blade Kuwagamon), Shutumon, and Tailmon (X-Antibody) (with or without Aquilamon).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Silphymon can evolve into Holydramon, Griffomon, Hououmon, Cherubimon (Virtue), Valkyrimon (with or without Garudamon, Garudamon X-Antibody, Angewomon, or Garudamon and Crescemon), Ancient Beatmon (with a Vaccine or Free Attribute Perfect Digimon from the Digimon Pendulum Z), Ancient Irismon (with the Spirit of Wind or Garudamon, Lilimon and Lilamon or a Vaccine Attribute Perfect Digimon from the Digimon Pendulum Z), Ancient Troiamon (with a Data or Free Attribute Perfect Digimon from the Digimon Pendulum Z), Armagemon, Dynasmon, Dynasmon (X-Antibody), Fujinmon, Mirage Gaogamon (with a Virus or Data Attribute Perfect Digimon from the Digimon Pendulum Z), Neptunemon, Ofanimon (with Taomon), Ornismon, Sakuyamon, Slash Angemon (with Megalo Growmon or Were Garurumon X-Antibody), Valdurmon (with Sinduramon), Zhuqiaomon (with a Virus Attribute Perfect Digimon from the Digimon Pendulum Z), and Craniummon.

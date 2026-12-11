@@ -1,3 +1,13 @@
 # Shoutmon X3
 
 A warrior called the "Physical Mode", born from three Digimon's combat instinct and possessing the fundamental abilities of "Spirit, Skill, and Power" in great supply. Its motion is rich with maneuverability, and it makes sport of the enemy with its acrobatic movements. It appears slender and because its flexible body joints absorb and dissipate the force they receive, it possesses the ability to resist impacts. The "V" on its chest can not only fire its "Three Victorize", which sweeps away hordes of opponents in a single strike, but can also be detached and used as the gigantic boomerang "Victorize Boomerang", instead of as a sword, as it is an all-purpose weapon that can even be thrown.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Shoutmon X3 can evolve from Patamon, Wolfmon, Ballistamon (with or without Shoutmon and Dorulumon, or Shoutmon Blue and Dorulumon, or Shoutmon B and Dorulumon, or Shoutmon Y and Dorulumon, or certain Digimon from the Digimon Card Game), Dorulumon (with or without Shoutmon and Ballistamon or Shoutmon X2, or Shoutmon Blue and Ballistamon, or Shoutmon B and Ballistamon, or Shoutmon Y and Ballistamon, or certain Digimon from the Digimon Card Game), Shoutmon (with or without Ballistamon and Dorulumon, or certain Digimon from the Digimon Card Game), Shoutmon X2 (with or without Dorulumon or certain Digimon from the Digimon Card Game), Shoutmon (Blue) (with Ballistamon and Dorulumon), Shoutmon B (with Ballistamon and Dorulumon), Shoutmon (Star Sword) (with or without certain Digimon from the Digimon Card Game), and Omega Shoutmon (with or without certain Digimon from the Digimon Card Game).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Shoutmon X3 can evolve into Megalo Growmon (with a Virus Attribute Adult Digimon from the Digimon Pendulum Z), Rize Greymon (with a Vaccine or Free Attribute Adult Digimon from the Digimon Pendulum Z), Shoutmon B (with Ballistamon and Dorulumon), Shoutmon (Blue) (with Ballistamon and Dorulumon), Shoutmon X3GM (with Greymon 2010 Anime Version and Mail Birdramon or Metal Greymon 2010 Anime Version), Shoutmon X3SD (with Skull Knightmon and Deadly Axemon or Dark Knightmon), Shoutmon X4 (with Starmons), Shoutmon X4B (with Beelzebumon 2010 Anime Version and Starmons), Shoutmon X4S (with Spadamon and Starmons), Shoutmon X5 (with or without Sparrowmon and Starmons or a Data Attribute Adult Digimon from the Digimon Pendulum Z), and Shoutmon X7(Superior Mode) (with or without certain Digimon from the Digimon Card Game).

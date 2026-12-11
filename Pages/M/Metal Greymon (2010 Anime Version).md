@@ -1,3 +1,13 @@
 # Metal Greymon (2010 Anime Version)
 
 The "Tactical-enhancement Mode", which possesses Mail Birdramon's armor on top of Greymon's power, is a form that was strengthened without hindering the fighting strength of Greymon, who specialized in close-combat fighting. As its "Trident Arm" is a technique that was enhanced exceptionally in offensive ability by adding extreme high-temperature claws on top of Greymon's already mighty power, and its "Giga Destroyer" is an annihilation technique in which it irradiates extremely high-energy, homing laser beams at all opponents in its surroundings, it has been strengthened from a Greymon that excelled in one-to-one battles to one that could fight one-to-many.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Metal Greymon (2010 Anime Version) can evolve from Greymon (with or without certain Digimon from the Digimon Card Game), Raremon (with a Data Attribute Adult Digimon from the Vital Bracelet Digital Monster), Greymon (Blue) (with or without certain Digimon from the Digimon Card Game), Ballistamon, Mail Birdramon (with or without Greymon 2010 Anime Version, Greymon Ash, Greymon O, or certain Digimon from the Digimon Card Game), Greymon (2010 Anime Version) (with Mail Birdramon), Greymon (Ash) (with Mail Birdramon), Greymon O (with Mail Birdramon), and Machmon (with a Virus Attribute Adult Digimon from the Vital Bracelet Digital Monster).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Metal Greymon (2010 Anime Version) can evolve into Mugendramon, Grand Locomon (with a Free or Data Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Greymon (X-Antibody), Decker Greymon (with Deckerdramon), Blitz Greymon, Chaosdramon (with or without certain Digimon from the Digimon Card Game), Grey Knightsmon (with or without Dark Knightmon, or Skull Knightmon and Deadly Axemon, or certain Digimon from the Digimon Card Game), Heavy Leomon (with a Vaccine Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Greymon (Virus) (X-Antibody), Metal Greymon (Cyber Launcher) (with or without Cyberdramon 2010 Anime Version or certain Digimon from the Digimon Card Game), Metal Greymon(Alterous Mode), Neo Vamdemon Darkness Mode (Metal Greymon) (with Neo Vamdemon Darkness Mode Vampire Army), Rampage Greymon (with Dorulumon and Ballistamon), Shoutmon X3GM (with Dorulumon and Shoutmon X2 or Shoutmon X3), Shoutmon X7(Superior Mode) (with or without certain Digimon from the Digimon Card Game), War Greymon, Zeke Greymon, and Greymon (Ash) (with Mail Birdramon).

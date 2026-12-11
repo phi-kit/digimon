@@ -1,3 +1,13 @@
 # Mad Leomon(Armed Mode)
 
 The "Weapon-frenzy Mode" of Mad Leomon, who gave itself a chainsaw as well as even more modifications. Due to its repeated modifications and unbalanced chainsaw, intense pain is always running through its body, enraging Mad Leomon. Because it is unable to stay still, due to its pain, it sees anything reflected in its eyes as an enemy, and attacks. For its "The Lion Sleeps Tonight", which looks as if it is trying to completely shake off its arm and detach the chainsaw, it chops things up without caring whether they are alive or inanimate. The Lion "Sleeps" when its hunger is satisfied, that is, when it has preyed upon an opponent. In order for the Lion to sleep, it must also defeat that opponent. For its "Lion Heart", in which its destructive impulses come to the surface, it runs wild and pierces the ground with its chainsaw, creating fissures which swallow the opponent. The appearance of the torn and broken ground is the very embodiment of Mad Leomon: Armed Mode's mind.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Mad Leomon(Armed Mode) can evolve from Mammon (with Mad Leomon, Chikurimon and Troopmon), Pteranomon (with Mad Leomon), Lilithmon (with or without certain Digimon from the Digimon Card Game), Mirage Gaogamon (with Mad Leomon and Starmons), Baalmon (with or without certain Digimon from the Digimon Card Game), Bagramon (with or without certain Digimon from the Digimon Card Game), Blastmon (with or without certain Digimon from the Digimon Card Game), Chikurimon (with or without Mad Leomon, Mammon and Troopmon, or certain Digimon from the Digimon Card Game), Damemon (with or without certain Digimon from the Digimon Card Game), Mad Leomon (with or without Mammon, Chikurimon and Troopmon, or only either Pteranomon or Troopmon, or Starmons and Mirage Gaogamon, or certain Digimon from the Digimon Card Game), Starmons (with Mad Leomon and Mirage Gaogamon), Tactimon (with or without certain Digimon from the Digimon Card Game), Troopmon (with or without Mad Leomon; or Mad Leomon, Chikurimon, and Mammon, or certain Digimon from the Digimon Card Game), Tyutyumon (with or without certain Digimon from the Digimon Card Game), Skull Knightmon (with or without certain Digimon from the Digimon Card Game), Darkness Bagramon (with or without certain Digimon from the Digimon Card Game), Muso Knightmon (with or without certain Digimon from the Digimon Card Game), and Tuwarmon (with or without certain Digimon from the Digimon Card Game).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Mad Leomon(Armed Mode) can evolve into Mad Leomon, Grappu Leomon, and Loader Leomon.

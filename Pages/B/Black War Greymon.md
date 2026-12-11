@@ -1,3 +1,13 @@
 # Black War Greymon
 
 A Virus-species War Greymon feared as the "Jet-black Dragon Warrior". Although its creed and principles are the polar opposite of those of the Virus Busters War Greymon, it exists for the sake of its own peculiar "Justice". It detests cowardice and foul play, and it doesn't consider itself a fellow of vulgar Digimon, even if they are of the same Virus-species. The full details of how it converted to a Virus are a mystery, and the "Brave Shield" equipped to its back is not engraved with the Crest of Courage. Its Special Move is similar to War Greymon's "Gaia Force", except that it takes all of the "negative emotions" within this world and concentrates them into one spot, and then fires it (Ankoku no Gaia Force).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Black War Greymon can evolve from Agumon (Warp Evolution), Devimon, Metal Greymon (Virus), Skull Greymon (with or without Allomon), Ex-Tyranomon, Mega Seadramon, Megadramon (with or without Black Megalo Growmon), Metal Tyranomon, Cyberdramon, Fantomon, Metal Greymon (with or without a Data, Virus or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Vamdemon, Vermillimon (with or without a Vaccine, Virus or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), War Greymon, Waru Seadramon, Agumon (Black) (Warp Evolution), Allomon (with Skull Greymon), Archnemon, Black Megalo Growmon (with or without Megadramon), Greymon (Blue), Mametyramon (with a Vaccine or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Matadrmon, Mega Seadramon (X-Antibody), Megalo Growmon, Megalo Growmon (Orange), Megalo Growmon (X-Antibody), Metal Greymon (X-Antibody), Metal Greymon(Alterous Mode) (with a Data or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Tyranomon (X-Antibody), Mistymon, and Shakkoumon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Black War Greymon can evolve into Diablomon (with Gran Kuwagamon), Omegamon (with or without Saber Leomon, Metal Garurumon, Metal Garurumon Black, Metal Garurumon X-Antibody, or any Ultimate level Digimon), Ancient Greymon, Black War Greymon (X-Antibody) (with or without the X-Antibody), Dorbickmon (with or without certain Digimon from the Digimon Card Game), Gaioumon, Omegamon (X-Antibody) (with or without Metal Garurumon, Metal Garurumon Black, or Metal Garurumon X-Antibody, or any Ultimate level Digimon), and Omegamon Zwart (with or without Metal Garurumon Black, Metal Garurumon or Metal Garurumon X-Antibody).

@@ -1,3 +1,13 @@
 # Metal Garurumon (X-Antibody)
 
 The final form of Garurumon, powered up by metallizing almost its entire body. Not only has it retained its natural keenness when it underwent metallization, but it can also pulverize the opponent with the countless weapons concealed throughout its body. It radiates invisible lasers from the four Laser Sights on the tip of its nose, and because it is able to analyze the targets before it using all of its sensors, such as infrared rays and X-rays, it is impossible to escape Metal Garurumon even when among the darkness outside of its field of vision. Also, it can release beam-shaped wings from the arms extending from its back, allowing it to fly about the Net Space at extremely high speed. Its Special Move is spewing cold air at absolute zero that completely freezes everything (Cocytus Breath). Anyone that suffers this attack has their vital functions instantly brought to a halt. The effect on Metal Garurumon's Digicore due to the X-Antibody It has been found that it has gained additional armaments as well as upgraded sensors. In order to arm its entire body to adapt to both long- and short-distance combat, it has taken on a bipedal form, and is equipped with the gatling gun "Metal Storm", which has the ability to snipe over long distances, bombard a large area at mid-range, and rapid-fire extremely quickly even at short distances, boasting of overwhelming firepower. Its combined bombardment capability is more than 1.2 times that of Magna Garurumon's; it is basically a mass of firearms in the form of a swift beast.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Metal Garurumon (X-Antibody) can evolve from Metal Greymon (Virus), Delumon, Metal Garurumon (with or without the X-Antibody), Metal Greymon, Were Garurumon, Archnemon (with or without Assaultmon and Caturamon), Metal Garurumon (Black), Were Garurumon (Black), Black Rapidmon, Caturamon (with or without Archnemon and Assaultmon), Megalo Growmon, Megalo Growmon (Orange), Mihiramon, Grappu Leomon, Assaultmon (with Caturamon and Archnemon), Cerberumon (X-Antibody), Megalo Growmon (X-Antibody), Cho·Hakkaimon, Garudamon (X-Antibody), Metal Greymon (X-Antibody), Metal Tyranomon (X-Antibody), Tankdramon (with the X-Antibody), and Were Garurumon (X-Antibody).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Metal Garurumon (X-Antibody) can evolve into Metal Garurumon (with the X Eraser), Omegamon (with or without War Greymon or Black War Greymon or War Greymon X-Antibody), Omegamon (X-Antibody) (with or without War Greymon X-Antibody, War Greymon, Black War Greymon, any Ultimate level Digimon, or Shine Greymon), and Omegamon Zwart.

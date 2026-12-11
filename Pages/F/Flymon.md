@@ -1,3 +1,13 @@
 # Flymon
 
 An Insect Digimon that possesses gigantic, baleful wings. With its gigantic wings it is able to fly about at extremely high speed, and it generates a great Howling Noise called buzzing while in flight, completely numbing the sense of hearing of those who hear it. Its body is protected by a hard shell, and it pinches the opponent between its large talons and brings death with the super-powerful stinger on its tail. Although the evolutionary processes of Insect Digimon are still unclear, it is thought that it evolved from a Kunemon-species, guessing by the appearance of its face. Its Special Move is firing the stinger on its tail (Deadly Sting), and it is said that Digimon who are stung with this stinger have their whole body paralyzed, then their body turns violet and they die. Incidentally, this isn't a problem for it because it is said the stinger grows back indefinitely.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Flymon can evolve from Gabumon, Dokunemon, Floramon, Funbeemon, Gizamon, Gottsumon, Guilmon, Kunemon, Mushmon, Tentomon, and Guilmon (X-Antibody).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Flymon can evolve into Monzaemon, Atlur Kabuterimon (Blue) (with Tortamon or Nise Drimogemon), Digitamamon, Aero V-dramon (with V-dramon or XV-mon), Ancient Beatmon (with Atlur Kabuterimon Red, Okuwamon and Scorpiomon), Anomalocarimon (with or without Ikkakumon), Archnemon (with or without Wendimon), Astamon (with Mad Leomon or Shadramon), Asuramon (with Igamon), Atlur Kabuterimon (Red), Beowolfmon (with Growmon), Big Mamemon (with Greymon or Revolmon), Cannonbeemon, Dagomon (with Coelamon, Ebidramon, Gesomon, Octmon, or Seadramon), Dark Knightmon (with Porcupamon), Dinobeemon, Etemon (with Bao Hackmon or Zubaeagermon), Fantomon (with Bakemon, Meramon, or Wizarmon), Gerbemon (with Red Vegimon, Woodmon, Togemon, or Kiwimon), Giromon, Groundramon (with Devidramon), Hangyomon (with Rukamon), Jewelbeemon, Lady Devimon (with Devimon), Megadramon (with Coredramon Green), Megalo Growmon (with Arresterdramon or Reppamon), Metal Mamemon (with Garurumon, Greymon, Angemon, Leomon, or Tailmon), Metal Tyranomon, Okuwamon, Piccolomon (with Kabuterimon, Tailmon, or Tortamon), Pumpmon (with Garurumon or Hanumon), Savior Hackmon (with Targetmon), Tiger Vespamon (with Dinobeemon and Karatenmon), Tonosama Gekomon (with Gekomon, Kuwagamon, Monochromon, or Starmon), Vamdemon (with or without Dokugumon), and Waru Monzaemon (with Mechanorimon, Guardromon, Tankmon, Clockmon, or Thunderballmon).

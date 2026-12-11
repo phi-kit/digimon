@@ -1,3 +1,13 @@
 # Blossomon
 
 With the appearance of a giant flower, it is a Perfect Plant Digimon that grew countless vines as roots from its body. Despite its strange appearance it is very docile, and due to its personality it rarely appears before others. For a plant it has an unusually long life span, and although the petals around its body (or face, really) fall out whenever the seasons change, it has the special ability to grow back new petals. It hates arid regions, and always inhabits areas near water. Its Special Move is hurling the tiny flowers growing from its vine tips like they were shuriken (Spiral Flower). These flower petals can cut through anything, no matter how hard.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Blossomon can evolve from Vegimon, Bakemon, Octmon (with Kiwimon or Sunflowmon, Togemon and Dokugumon), Starmon, Shellmon, Kuwagamon (with Pteranomon or Pteranomon X-Antibody), Blade Kuwagamon, Dokugumon (with Sunflowmon, Octmon and Togemon), Floramon (Warp Evolution), Flybeemon, Gawappamon, Kiwimon (with or without Octmon), Kuwagamon (X-Antibody) (with Pteranomon or Pteranomon X-Antibody), Mothmon, Parasaurmon (with a Data Attribute Adult Digimon from the Vital Bracelet Digital Monster), Peckmon, Pteranomon (with Kuwagamon or Kuwagamon X-Antibody), Pteranomon (X-Antibody) (with Kuwagamon or Kuwagamon X-Antibody), Reppamon, Snimon, Sunflowmon (with Octmon, Togemon and Dokugumon or a Free Attribute Adult Digimon from the Vital Bracelet Digital Monster), Togemon (with or without Sunflowmon, Octmon and Dokugumon), Togemon (X-Antibody), Tylomon, Tylomon (X-Antibody), Woodmon, and Zassoumon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Blossomon can evolve into Anubimon (with Garudamon), Barbamon, Bloom Lordmon (with a Vaccine or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Boltmon (with Death Meramon or Pumpmon), Ceresmon, Ceresmon Medium, Crossmon (with Nanomon), Griffomon (with or without Delumon, certain Digimon from the Pendulum Ver.20th series, or certain Data Perfect Digimon from the Digimon Pendulum), Hydramon, Jumbo Gamemon, Lilithmon (with Marin Devimon), Lotusmon (with or without Lady Devimon or with Kabukimon and Shurimon), Metal Garurumon (with or without Knightmon, Big Mamemon, or Metal Mamemon), Metal Seadramon (with Anomalocarimon or Mega Seadramon), Plesiomon (with Hangyomon), Rafflesimon (with or without a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Ravmon, Rosemon (with or without Lilimon and Lilamon), Saber Leomon (with Piccolomon or Triceramon), Sleipmon, Spinomon, Xros Up Arresterdramon (Blossomon) (with Arresterdramon), and Xuanwumon.

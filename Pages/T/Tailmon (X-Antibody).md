@@ -1,3 +1,13 @@
 # Tailmon (X-Antibody)
 
 It has a very healthy curiosity, so it loves pranks. Although its body is small, it is a precious Holy-species Digimon, and its appearance does not match the true strength it possesses. It wears a Holy Ring on its tail, proof that it is a Holy-species, but if this Holy Ring is lost, its power is decreased and it can no longer exhibit its original power. In order to defend itself, it wears long claws copied from Saber Leomon's data. Its Special Move is using its long claws and attacking the opponent (Neko Punch). The effect on Tailmon's Digicore due to the X-Antibody Its body has become smaller, its curiosity and desire to cause mischief have been enhanced even more, and its original, innocent demeanor manifests strongly. Rather than transforming into a fighting figure, it is said that the reason why Tailmon's original, natural form was drawn out this way is that it was a transformation which eliminated redundant features and exhibited more of the holy power hidden within Tailmon. The suzu-shaped "Holy Chime" attached to its ear rings intensely due to the extent of its holy power, and has the ability to drive off evil Digimon.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Tailmon (X-Antibody) can evolve from Gabumon, Palmon, Tailmon (with or without the X-Antibody), Patamon, Gazimon, Bakumon, Plotmon, Gabumon (Black), Gabumon (X-Antibody), Palmon (X-Antibody), Gazimon (X-Antibody), Kudamon, Kudamon (2006 Anime Version), Lopmon (X-Antibody), and Plotmon (X-Antibody).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Tailmon (X-Antibody) can evolve into Angewomon (with or without Starmon or Starmon X-Antibody), Holy Angemon, Jyagamon, Lady Devimon, Atlur Kabuterimon (Red), Lilimon, Were Garurumon, Bitmon (with the Digimental of Friendship), Dinobeemon (with Greymon, Greymon 2010 Anime Version, Greymon Blue, or Greymon X-Antibody), Lynxmon (with the Digimental of Courage), Maildramon (with the Digimental of Miracles), Nefertimon (with or without the Digimental of Light), Opossummon (with the Digimental of Kindness), Swanmon (with the Digimental of Love), Tylomon (with the Digimental of Sincerity), Silphymon (with or without Aquilamon), Goatmon (with the Digimental of Hope), Kabukimon (with the Digimental of Purity), Bastemon (with or without Black Tailmon), Betsumon, Lilimon (X-Antibody), Angewomon (X-Antibody), Butterflamon (with or without the Digimental of Knowledge), Grademon, Lilamon, Mamemon (X-Antibody), Triceramon (X-Antibody), and Were Garurumon (X-Antibody).

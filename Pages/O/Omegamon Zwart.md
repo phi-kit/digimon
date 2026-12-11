@@ -1,3 +1,13 @@
 # Omegamon Zwart
 
 A Holy Knight Digimon born from the fusion of the Virus Busters War Greymon and Metal Garurumon due to the powerful wills of everyone who wished for good, and who is one of the "Royal Knights". As a Digimon that combines the special qualities of the two, it is a multitype warrior capable of fully demonstrating those abilities in any given situation. In recent years, it has been confirmed that if the secretion "Black Digitron", which completely blackens one's figure, is mixed in with someone in some form or other, they will temporarily take on a black appearance, and during that time, their power will increase. It is equipped with a sword and shield on its War Greymon-shaped left arm, and a cannon and missiles on its Metal Garurumon-shaped right arm. The cape on its back is automatically deployed when dodging an opponent's attack, or when it is flying. Its Special Move is freezing the opponent with frigid, absolute zero shots which it fires from the Metal Garurumon-shaped cannon (Garuru Cannon). Also, its left arm is equipped with the invincible blade, "Grey Sword".
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Omegamon Zwart can evolve from Metal Greymon (Virus), Skull Greymon (with a Free or Vaccine Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Ex-Tyranomon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Garurumon (with War Greymon and the Black Digitron), Omegamon (with Black Digitron), Vermillimon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), War Greymon (with Metal Garurumon and the Black Digitron), Black War Greymon (with or without Metal Garurumon Black, Metal Garurumon or Metal Garurumon X-Antibody), Metal Garurumon (Black) (with or without Black War Greymon), Pandamon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Were Garurumon (Black), Rhinomon (with a Vaccine or Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Cerberumon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Mametyramon, Metal Garurumon (X-Antibody), War Greymon (X-Antibody), Arresterdramon (with Omega Shoutmon), Metal Greymon(Alterous Mode), Omega Shoutmon (with Arresterdramon), Were Garurumon(Sagittarius Mode), and Yaeger Dorulumon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Omegamon Zwart can evolve into Omegamon (X-Antibody), Omegamon Alter-B, Omegamon Zwart Defeat, and Omegamon(Merciful Mode).

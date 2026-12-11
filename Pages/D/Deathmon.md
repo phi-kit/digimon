@@ -1,3 +1,13 @@
 # Deathmon
 
 Like Demon it was originally a high-ranking Angel Digimon, but it fell to the Dark Area and is now one of the Demon Lord Digimon. Even though it is a Demon Lord Digimon, it is different from other Fallen Angel and Devil Digimon in that it does not run the whole gamut of wickedness, but instead does its utmost to carefully maintain a position of neutrality. However, it is a terrifying Digimon, and it is told that at the time of the approaching final battle, that whitened appearance will change to jet-black darkness, and it will transform into a god of destruction. Its Special Moves are an arrow of death fired from the evil eyes on its hands (Death Arrow), and a laser beam fired when the eye in its head shines deep crimson (Explosion Eye). Deathmon was adopted from a winning Digimon entry in the "Digimon Web Dot-art Contest" which belonged to Mr. Takahiro Ino from Yamagata prefecture.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Deathmon can evolve from Devimon (with Phascomon and Barbamon), Monzaemon (with Pandamon or Digitamamon), Digitamamon (with Pandamon or Monzaemon), Ex-Tyranomon (with or without Jyagamon or a Vaccine or Data Attribute Perfect Digimon from the Digimon Pendulum Z), Megadramon (with Jyureimon), Nanomon, Giromon, Jyagamon (with Ex-Tyranomon), Chimairamon (with a Data or Free Attribute Perfect Digimon from the Digimon Pendulum Z), Mummymon (with or without a Vaccine or Data Attribute Perfect Digimon from the Digimon Pendulum Z), Skull Satamon, Jyureimon (with Megadramon), Algomon (Perfect) (with a Vaccine or Data Attribute Perfect Digimon from the Digimon Pendulum Z), Barbamon (with Phascomon and Devimon), Cerberumon (with a Vaccine or Data Attribute Perfect Digimon from the Digimon Pendulum Z), Dinobeemon (with a Data or Free Attribute Perfect Digimon from the Digimon Pendulum Z), Kaiser Leomon, Loader Leomon (with a Data, Virus or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Neo Devimon (with a Vaccine or Data Attribute Perfect Digimon from the Digimon Pendulum Z), Paildramon (with a Data or Free Attribute Perfect Digimon from the Digimon Pendulum Z), Pandamon (with Monzaemon or with Digitamamon), Phascomon (with Devimon and Barbamon), Raihimon (with a Vaccine, Data or Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Sephirothmon, Soundbirdmon (Warp Evolution with several), and Velgrmon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Deathmon can evolve into Belial Vamdemon (with Venom Vamdemon, Cerberumon, Archnemon and Mummymon) and Deathmon (Black).

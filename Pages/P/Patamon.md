@@ -1,3 +1,13 @@
 # Patamon
 
 A Mammal Digimon characterized by its large ears. It is able to fly through the air by using them as large wings, but because it only goes at a speed of 1 km/h, it is said that it is definitely faster walking. However, it's very popular because its appearance is cute when it is desperately flying (though it seems that it doesn't feel the same). Due to its extremely obedient personality, its trainers are well-defended. Also, even though Patamon doesn't wear a Holy Ring, it is able to exhibit its hidden holy power, and it appears to have inherited the genes of ancient Digimon. Its Special Moves are sucking in air then spewing an air shot out in one burst (Air Shot), and striking the opponent with its large ears (Hane Binta).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Patamon can evolve from Tokomon, Cupimon, Frimon, Greymon, Sukamon, Upamon, and Wanyamon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Patamon can evolve into Airdramon (with or without V-mon or Yuki Agumon), Angemon (with or without Piyomon), Birdramon, Devimon, Numemon, Tyranomon, Garurumon, Greymon, Bakemon, Centalmon, Cockatrimon, Deltamon, Devidramon, Drimogemon, Leomon, Mojyamon, Orgemon, Starmon, Tailmon, Tortamon, Unimon (with or without Piyomon), V-dramon, Agnimon, Ankylomon, Aquilamon, Baromon (with the Digimental of Courage), Bio Stegomon, Black Tailmon, Chackmon (with the Human Spirit of Ice), Coatlmon, Culumon (with Otamamon, Wormmon and Piccolomon), Darcmon, Diatrymon, Dinohumon, Fladramon, Geremon, Gorimon, Growmon (Orange), Holy Angemon (Warp Evolution), Holydramon (with Tailmon, Terriermon, and Kudamon 2006 Anime Version), Ice Devimon (with or without Kuramon), Igamon, Kyubimon, Lekismon, Liamon, Magnamon, Manbomon (with the Digimental of Light), Mantaraymon (with or without the Digimental of Sincerity), Meicoomon, Mimicmon, Mothmon (with the Digimental of Knowledge), Musyamon, Nanimon, Nefertimon, Nefertimon (X-Antibody), Pegasmon (with or without the Digimental of Hope), Pidmon, Pipismon (with or without the Digimental of Love), Ponchomon (with the Digimental of Purity), Prairiemon (with or without the Digimental of Kindness), Pteranomon, Pteranomon (X-Antibody), Raremon, Reppamon, Revolmon, Rhinomon (with the Digimental of Miracles or Digimental of Fate), Rhinomon (X-Antibody), Sukamon, Seraphimon (Warp Evolution), Shellmon, Shoutmon X3, Shoutmon X7(Superior Mode) (with Every Digimon from the Digital World), Siesamon, Snimon, Stegomon (with the Digimental of Friendship), Swanmon, Tailmon (X-Antibody), Turuiemon, Witchmon, Wizarmon, XV-mon, and Sunflowmon.

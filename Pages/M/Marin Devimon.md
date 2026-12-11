@@ -1,3 +1,13 @@
 # Marin Devimon
 
 A dirty fighter that even Devimon hates to fight. Though it is a subspecies of Devimon, it completely lacks all emotions but hatred due to its lonely life in the ocean depths. In order to win by any means, it won't let up with its attacks even if the opponent loses their fighting spirit. The two tentacles growing from its back each possess their own will, so they will struggle for the catch and act without permission. Its Special Move is discharging a venomous ink from its mouth (Guilty Black).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Marin Devimon can evolve from Devimon (with or without Skull Knightmon), Meramon, Numemon (with Ice Devimon and Gesomon), Whamon, Coelamon, Devidramon, Ebidramon (with any Virus Adult Digimon from the Digimon Pendulum COLOR), Evilmon (with Gesomon), Depthmon (with or without Tylomon or Tylomon X-Antibody), Dinohumon, Fangmon, Gesomon (with or without Evilmon or Ice Devimon and Numemon), Gesomon (X-Antibody), Ice Devimon (with or without Gesomon and Numemon), Mantaraymon, Mantaraymon (X-Antibody), Octmon (with or without any Data Adult or any Virus Adult Digimon from the Digimon Pendulum COLOR), Orcamon, Rukamon, Seahomon, Shellmon, Skull Knightmon (with Devimon), Submarimon (with Tylomon or Tylomon X-Antibody), Tesla Jellymon (with or without a Virus Attribute Adult Digimon from the Vital Bracelet Digital Monster or any Virus Adult Digimon from the Digimon Pendulum COLOR), Wendimon, Tylomon (with Depthmon or Submarimon), and Tylomon (X-Antibody) (Jogress with Depthmon or Submarimon).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Marin Devimon can evolve into Marin Angemon, Ancient Mermaimon, Ancient Megatheriumon, Cthyllamon, Darkdramon (with Megadramon), Demon (with or without Lady Devimon), Diablomon (with Infermon and Gigadramon), Dukemon (X-Antibody), Leviamon, Lilithmon (with Blossomon), Metal Etemon (with Tonosama Gekomon or Okuwamon), Metal Seadramon (with or without Anomalocarimon, Metal Tyranomon, or any Vaccine Perfect Digimon from the Digimon Pendulum COLOR), Mugendramon, Piemon (with Blue Meramon, Fantomon and Matadrmon or with Vamdemon or Fantomon), Pinochimon (with Jyureimon or Gerbemon), Plesiomon, Pukumon (with or without any Perfect Digimon, certain Digimon from the Pendulum Ver.20th series, certain Virus Perfect Digimon from the Digimon Pendulum except Dagomon and Tonosama Gekomon, or any Data Perfect or any Virus Perfect Digimon from the Digimon Pendulum COLOR), Seraphimon, Venom Vamdemon (with Waru Monzaemon), Vikemon (with Mermaimon), and Voltobautamon.

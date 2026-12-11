@@ -1,3 +1,13 @@
 # Lilimon
 
 A Fairy Digimon born from beautifully blooming flower petals. Although it looks like it has an appearance like a human child, it is a Perfect Digimon hiding unfathomable power within. Due to its whimsical, tomboyish personality, it is said that it will open its heart to a human girl with a similar temperament. Also, because it becomes unable to settle down if it starts crying like a crybaby, a great effort is necessary to win it over. However, it also has an aspect that kindly extends its hand to small or weak things. It can fly in the air with the four leaf-like wings growing from its back, and it is said that after Lilimon flies by, a fresh breeze will blow. Its Special Move is thrusting both of its arms forward, making a gun muzzle from the petals on its wrists, and shooting an energy shell (Flow' Cannon).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Lilimon can evolve from Angemon, Vegimon (with or without a Data Attribute Adult Digimon from the Vital Bracelet Digital Monster), Kabuterimon (with Togemon and Yanmamon), Tailmon, Kuwagamon, Hudiemon, Igamon, Kiwimon, Kougamon, Leomon, Parasaurmon, Peacockmon, Pidmon, Pucchiemon, Pucchiemon (Green), Red Vegimon, Shurimon, Snimon (with a Free Attribute Adult Digimon from the Vital Bracelet Digital Monster), Sunflowmon, Tailmon (X-Antibody), Togemon (with or without the Crest of Purity or Kabuterimon and Yanmamon), Togemon (X-Antibody), and Yanmamon (with or without Togemon and Kabuterimon).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Lilimon can evolve into Marin Angemon (with or without Mega Seadramon), Holydramon (with or without Angewomon or Lilamon), Ancient Irismon (with Silphymon, Garudamon and Lilamon), Bancho Lilimon, Belial Vamdemon, Bloom Lordmon, Boltmon (with Death Meramon or Pumpmon), Ceresmon, Griffomon (with Blossomon or Delumon), Hydramon (with a Free or Vaccine Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Lilimon (X-Antibody) (with or without X-Antibody), Lilithmon, Lotusmon, Mervamon, Metal Garurumon (with Knightmon, Big Mamemon, or Metal Mamemon), Metal Seadramon (with Anomalocarimon or Mega Seadramon), Minervamon (with or without Andiramon Deva, Monzaemon and Pandamon), Pinochimon, Plesiomon (with Hangyomon), Rafflesimon, Rosemon (with or without certain Data Perfect Digimon from the Digimon Pendulum, Vamdemon, Matadrmon, or Lilamon and Blossomon), Rosemon (X-Antibody), Saber Leomon (with Piccolomon or Triceramon), Sakuyamon, Shoutmon X7(Superior Mode) (with Every Digimon from the Digital World), and Spinomon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster).

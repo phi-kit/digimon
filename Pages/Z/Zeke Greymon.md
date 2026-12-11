@@ -1,3 +1,13 @@
 # Zeke Greymon
 
 Zeke Greymon is a new form attained when the legendary Digimon bestowed "Evolution" upon a Metal Greymon that sought perfect victory. Its body armor, bestowed by the legendary Digimon, is solid, virtual super-metal called Chrome Digizoid, and it was enhanced further to form a body of "Gold Digizoid", which emits a noble, golden radiance simply due to its dazzle. It is surprisingly lightweight for the great defensive ability it possesses, so its movements are more agile than one would imagine from its heavy-looking armor. Zeke Greymon's combat strength has high, all-round potential. It specializes in a strategy where it restrains the enemy with the "Plasma Railgun" on its right hand, while chopping them up in a single blow to their trunk with its "Trident Fang", and it deals with long-range or high-altitude enemies by shooting a high-power energy shot (Hyper Launcher). Also, when facing a large army, it burns most opponents to cinders with its "Zeke Flame", in which it spews hellfire out of its mouth, and when facing a formidable opponent, it slaughters them by maintaining a lowered stance while it becomes an arrow of shining light and charges at them, releasing the energy at point-blank range to atomize them (Final Strikes).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Zeke Greymon can evolve from Metal Greymon (Virus) (with or without Any Cyborg Digimon), Metal Mamemon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Greymon (with or without Any Cyborg Digimon or Arbormon), Arbormon (with Metal Greymon), Locomon, Metal Greymon (X-Antibody) (with any Cyborg Type Digimon), Loader Leomon (with a Data or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Greymon (2010 Anime Version), Metal Greymon (Cyber Launcher), Greymon (2010 Anime Version), Atlur Ballistamon (with a Virus Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Metal Greymon(Alterous Mode), Rebellimon, and Sukamon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Zeke Greymon can evolve into Omegamon (with Any Lv.6 Garurumon from the Digimon Card Game), Shoutmon DX (with or without Omega Shoutmon or certain Digimon from the Digimon Card Game), Shoutmon EX6 (with Omega Shoutmon, Atlur Ballistamon, Yaeger Dorulumon and Raptor Sparrowmon), Shoutmon X7 (with or without Omega Shoutmon, Ballistamon, Dorulumon, Starmons and Sparrowmon or Omega Shoutmon and Shoutmon X5, or certain Digimon from the Digimon Card Game), and Shoutmon X7(Superior Mode) (with or without Every Digimon from the Digital World or certain Digimon from the Digimon Card Game).

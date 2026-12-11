@@ -1,3 +1,13 @@
 # Igamon
 
 A mysterious Digimon wearing a red mask. It is wandering the Digital World and building its training. It is a master of espionage, and if it is hiding within the trees of a forest, or hiding underwater, catching sight of its figure is considerably difficult. Also, although it differs in school and doctrine from Revolmon, who is also one of the "Virus Busters", they are comrades in arms since olden times, and are also good rivals. Its Special Move is using a gigantic shuriken (Iga-ryū Shuriken Nage).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Igamon can evolve from Agumon, Gabumon, Vegimon, Palmon, Patamon, Gottsumon, Alraumon, Clear Agumon, Floramon (with or without Hawkmon), Mushmon, Tukaimon, Plotmon, Shamamon, Goburimon, Agumon (2006 Anime Version), Agumon (Black), Agumon (X-Antibody), Falcomon, Gabumon (Black), Gabumon (X-Antibody), Gottsumon (X-Antibody), Hawkmon (with Floramon), Koemon, Kotemon, Lalamon, Palmon (X-Antibody), Petit Mamon, Swimmon, and Terriermon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Igamon can evolve into Mamemon, Metal Mamemon (with or without Platinum Scumon or certain Digimon of the Pendulum Ver.20th series, or any Data Adult or certain Data Perfect Digimon from the Digimon Pendulum), Angewomon (with any Virus Adult Digimon from the Digimon Pendulum), Piccolomon, Giromon, Jyagamon, Asuramon (with certain Digimon from the Pendulum Ver.20th series or any Vaccine Adult Digimon from the Digimon Pendulum), Lilimon, Tekkamon (with Hyougamon), Were Garurumon, Aero V-dramon (with Birdramon or V-dramon), Andromon (with Revolmon), Anomalocarimon (with Coelamon), Beowolfmon (with Growmon), Big Mamemon (with Tankmon, Clockmon, or Thunderballmon), Cyberdramon (with Greymon), Dagomon (with Gesomon or Octmon), Dark Knightmon (with Porcupamon), Duramon (with Bao Hackmon), Fantomon (with Bakemon), Garudamon (with V-dramon), Gerbemon (with Red Vegimon or Woodmon), Groundramon (with Coredramon Blue or Devidramon), Hangyomon (with Ebidramon or Seadramon), Jyureimon (with or without Kougamon), Kabukimon (with Tailmon and Floramon), Karatenmon, Kyukimon, Lady Devimon (with Devimon), Lilamon, Mamemon (X-Antibody), Megadramon (with Coredramon Blue or Coredramon Green), Pumpmon (with Meramon or Wizarmon), Rize Greymon (with Reppamon), Savior Hackmon (with Targetmon or Zubaeagermon), Shakkoumon, Superstarmon (with Revolmon), Tonosama Gekomon (with Gekomon or Kuwagamon), Triceramon (X-Antibody), Vademon, Vamdemon (with Devimon), Waru Monzaemon (with Mechanorimon or Guardromon), Were Garurumon (X-Antibody), Whamon Perfect (with Ikkakumon or Rukamon), and Volcamon.

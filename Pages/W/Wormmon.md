@@ -1,3 +1,13 @@
 # Wormmon
 
 A Larva Digimon with a timid, cowardly personality. Just like V-mon and the others, it's a descendant of an ancient species, so it is able to perform special Armor evolutions, but since Wormmon is powerless when by itself, it can't possibly match up to larger Digimon. However, by Armor evolving with the power of the Digimentals, it is able to manifest unbelievable power. Also, it is said that in order for the fragile larva to grow into a powerful imago, Wormmon will one day evolve into an Adult overflowing with power. It can definitely be said that it is a Digimon who has hidden potential for the future. Its Special Moves are spitting out the threads of a tough, adhesive net, completely restricting the opponent's movements (Nebaneba Net), and spitting out stiff threads that are as thin as a silk thread but as pointed and sharp as a needle (Silk Thread).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Wormmon can evolve from Mochimon, Pyocomon, Chocomon, Minomon, Algomon (Baby II), Budmon, Greymon, Poromon, and Sukamon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Wormmon can evolve into Airdramon, Angemon, Devimon, Meramon, Numemon, Seadramon, Garurumon, Greymon, Kabuterimon, Bakemon, Tailmon, Shellmon, Gekomon, Gokimon, Ikkakumon, Kuwagamon, Dokugumon, Flybeemon, Snimon, Togemon, Woodmon, Yanmamon, Revolmon, Sand Yanmamon, Ice Devimon, Archelomon (with or without the Digimental of Sincerity), Bullmon (with or without the Digimental of Hope), Coatlmon (with or without the Digimental of Light), Nohemon (with or without Digimental of Purity), Owlmon (with or without the Digimental of Love), Sorcerimon, Stingmon (with or without the Digimentals of Courage, Friendship, Love, and Purity or Tentomon), Togemogumon (with or without the Digimental of Friendship), Witchmon, Bio Coatlmon, Blitzmon (with the Human Spirit of Thunder), Boogiemon, Culumon (with Patamon, Otamamon and Piccolomon), Dinobeemon (with Stingmon and XV-mon), Fla Wizarmon (with or without the Digimental of Courage), Geremon, Holsmon, Hudiemon (with or without Mishima Erika), Imperialdramon(Fighter Mode) (Warp Evolution), Kongoumon (with or without the Digimental of Miracles or Digimental of Fate), Kuwagamon (X-Antibody), Meicoomon, Mercuremon, Pucchiemon (with or without the Digimental of Kindness), Pucchiemon (Green) (with the Digimental of Kindness), Rhinomon (X-Antibody), Sukamon, Searchmon (with or without the Digimental of Knowledge), Shadramon (with or without the Digimental of Courage), Shurimon, Stingmon (Black), Waspmon, Yaksamon, and XV-mon.

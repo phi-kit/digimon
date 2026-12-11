@@ -1,3 +1,13 @@
 # Pinochimon
 
 Built from the body of a cursed Jyureimon, it is an Ultimate Puppet Digimon. It is thought that it was probably a single fiendish hacker that constructed Pinochimon from Jyureimon's data. It has an appearance like a marionette, but it can move under its own volition. Its personality is detestable, as it tells fibs, and when a computer presents false information, it is the work of Pinochimon. Its Special Move is packing gunpowder into its revolver-style hammer, then striking with its strongest technique (Bullet Hammer). If one suffers this attack, they will probably vanish without a trace, not just from the hammer's blow but also from the explosion of the gunpowder.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Pinochimon can evolve from Mamemon, Metal Greymon (Virus) (with Jyureimon or Gerbemon), Monzaemon (with Waru Monzaemon), Vademon (with Jyureimon or Gerbemon or Jyureimon, Vegimon and Drimogemon), Vegimon (with Jyureimon, Vademon and Drimogemon), Skull Greymon (with Jyureimon or Gerbemon), Dagomon (with Jyureimon or Gerbemon), Digitamamon, Drimogemon (with Jyureimon, Vademon and Vegimon), Ex-Tyranomon, Marin Devimon (with Jyureimon or Gerbemon), Megadramon (with Jyureimon or Gerbemon), Metal Tyranomon (with Jyureimon or Gerbemon), Nanomon (with Jyureimon or Gerbemon), Okuwamon (with Jyureimon or Gerbemon), Tonosama Gekomon (with Jyureimon or Gerbemon), Lady Devimon (with Jyureimon or Gerbemon), Delumon, Fantomon (with Jyureimon or Gerbemon), Lilimon, Tekkamon, Vamdemon (with Jyureimon or Gerbemon), Waru Monzaemon (with or without Monzaemon or Jyureimon or Gerbemon), Catch Mamemon, Gerbemon (with Jyureimon, any Perfect Digimon, certain Digimon from the Pendulum Ver.20th series, Shurimon, or certain Virus Perfect Digimon from the Digimon Pendulum except Jyureimon), Jyureimon (with or without Gerbemon, any Perfect Digimon, or Vademon, Vegimon, and Drimogemon, or certain Digimon from the Pendulum Ver.20th series, or Shurimon, or certain Virus Perfect Digimon from the Digimon Pendulum except Gerbemon), Lilamon, Pumpmon, and Shurimon (with or without Gerbemon or Jyureimon).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Pinochimon can evolve into Apocalymon (with or without Metal Seadramon or Mugendramon, Piemon and Metal Seadramon or Vamdemon, Skull Satamon, Lady Devimon, Evilmon and Pico Devimon), Ancient Troiamon, Shoutmon X7(Superior Mode) (with Every Digimon from the Digital World), Xros Up Shoutmon (Pinochimon) (with Shoutmon King Ver.), and Cernumon (with Hydramon or Griffomon).

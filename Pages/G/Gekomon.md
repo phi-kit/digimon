@@ -1,3 +1,13 @@
 # Gekomon
 
 An Amphibian Digimon that charms those around it with a pleasant voice that is hard to imagine by looking at its bizarre appearance. The chords produced from the three holes at the tip of its tongue and the ad-libbing of the horn coiled around its neck allow it to control the opponent's emotions as it pleases. It is rumored to be born when a famous piece is written in music composition software, so it has become sort of a status symbol among the musicians of the world. Its Special Move is crushing the enemy from within using ultra-high frequency vibrations (Crush Symphony).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Gekomon can evolve from Betamon (with or without Otamamon), Ganimon, Otamamon (with or without Betamon), Tentomon, Shakomon, Betamon (X-Antibody), Dracumon, Ganimon (X-Antibody), Gizamon, Gottsumon, Gottsumon (X-Antibody), Modoki Betamon, Otamamon (Red), Otamamon (X-Antibody), and Wormmon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Gekomon can evolve into Mega Seadramon, Okuwamon (with or without any Data Adult or any Virus Adult Digimon from the Digimon Pendulum COLOR), Tonosama Gekomon (with or without Monochromon, Monochromon X-Antibody, certain Digimon of the Pendulum Ver.20th series, or certain Virus Adult, any Data Adult, or certain Virus Perfect Digimon from the Digimon Pendulum), Triceramon (with any Vaccine Adult Digimon from the Digimon Pendulum COLOR), Whamon Perfect, Piccolomon (with Tortamon, certain Digimon of the Pendulum Ver.20th series, or any Vaccine Adult Digimon from the Digimon Pendulum), Aero V-dramon (with V-dramon or XV-mon), Anomalocarimon (with Ankylomon or with certain Digimon of the Pendulum series), Astamon (with Mad Leomon or Shadramon), Asuramon (with Igamon), Beowolfmon (with Growmon), Big Mamemon (with Greymon or Revolmon), Brachimon, Dagomon (with certain Digimon of the Pendulum series), Dark Knightmon (with Porcupamon), Etemon (with Bao Hackmon or Zubaeagermon), Fantomon (with Bakemon, Meramon, or Wizarmon), Gerbemon (with Red Vegimon, Woodmon, Togemon, or Kiwimon), Groundramon (with Devidramon), Hangyomon (with or without Raremon or certain Digimon of the Pendulum series), Hippogriffomon, Lady Devimon (with Devimon), Mach Gaogamon (with Gaogamon and Guardromon), Maildramon, Megadramon (with Coredramon Green), Megalo Growmon (with Arresterdramon or Reppamon), Pumpmon (with Garurumon or Hanumon), Savior Hackmon (with Targetmon), Scorpiomon, Tankdramon, Vamdemon (with Dokugumon), Volcamon (with Gokimon or Jungle Mojyamon), and Waru Monzaemon (with Mechanorimon, Guardromon, Tankmon, Clockmon, or Thunderballmon).

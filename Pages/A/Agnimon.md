@@ -1,3 +1,13 @@
 # Agnimon
 
 A Digimon that possesses power over Flame which bears the might of one of the legendary Warrior Ten. Because its "Digicore" is wrapped in the Spiritual Fire which is called a holy blaze, it is able to freely manipulate flames. It is an incarnation of the "Firewall" that defends the Net, and is also a guardian deity. Because of its easily fired-up personality, it has a soldier-like aspect that practices mental training with yoga exercises, and its way of speaking is somewhat archaic, like a kenpo artist. In battle, it fights by freely using Oriental martial arts, and accumulates flames at one point of its body with a trick that focuses its spirit, to raise its offensive ability. Its Special Moves are unleashing a blazing dragon from its flame-clad fist (Burning Salamander), and unleashing a whirlwind kick of flames (Salamander Break).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Agnimon can evolve from Agumon (with or without the Human Spirit of Fire or Coronamon), Birdramon, Greymon (with Hookmon or with the Human Spirit of Fire), Patamon, Gottsumon, Goburimon, Upamon, Red V-dramon, Guilmon (with or without Human Spirit of Fire), Kyubimon (with Dinohumon), Agumon (2006 Anime Version), Agumon (Black) (2006 Anime Version), Algomon (Baby II), Coronamon (with Agumon), Dinohumon (with Kyubimon), Flamon, Gottsumon (X-Antibody), Guilmon (X-Antibody), Hookmon (with Greymon), Vritramon (with or without Slide Evolution), and Wanyamon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Agnimon can evolve into Yukidarumon, Metal Tyranomon, Unimon, Death Meramon, Hououmon, Fladramon (with the Digimental of Courage), Stingmon, Superstarmon (with a Vaccine Attribute Adult Digimon from the Vital Bracelet Digital Monster), Dobermon, Dukemon, Ancient Greymon (Ancient Evolution with or without Metal Greymon, Paildramon and Master Tyranomon, or certain Digimon from the Digimon Card Game), Aldamon (with or without Vritramon, Metal Greymon, Metal Greymon Virus, or Metal Greymon X-Antibody), Apollomon (with Flaremon and Fladramon), Baboongamon, Dark Superstarmon (with a Virus Attribute Adult Digimon from the Vital Bracelet Digital Monster), Gigasmon (with a Data Attribute Adult Digimon from the Vital Bracelet Digital Monster), Hookmon, Kaiser Greymon (with or without Vritramon), Magna Garurumon (with Magnamon or Magnamon X-Antibody), Matadrmon, Minervamon, Rize Greymon, Shine Greymon (with or without Rize Greymon and Master Tyranomon), Susanoomon, Vritramon (with or without Slide Evolution and Reverse Slide Evolution, the Beast Spirit of Fire or Any Adult Digimon), and Agumon (Black) (2006 Anime Version).

@@ -1,3 +1,13 @@
 # Coredramon (Blue)
 
 Digimon bearing the name "Dramon" always have Dragon-factor data in their Digicore, and the higher the percentage of that data, the more the shape of their body resembles a Dragon-type, but Coredramon's Dragon-factor data has reached 100%, so it is undoubtedly a pure-blooded Dragon Digimon. The blue-skinned Coredramon is said to be the evolved form of a Dracomon that ingested large quantities of a rare gem called "Blue Diamante", which is mined only in mountainous regions with very high altitudes, and is able to fly at high speed with its developed wings to survive in the steep mountains. Its Special Moves are unleashing a scorching breath that shines blue (Blue Flare Breath), and using its powerful tail to deliver a bitter blow to the opponent (Strike Bomber). "Blue Flare Breath" is effective at decomposing the texture data covering the surface of a Digimon's body, so Digimon that suffer this breath will be susceptible to attacks on their exposed Digicores. Like Dracomon, it has a scale referred to as the "Gekirin", and if it is touched there, it loses its mind to an excess of anger, and indiscriminately fires its "G Shurunen-II", a diverging laser beam in which it makes the horns on its head glow intensely, then fires from its mouth.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Coredramon (Blue) can evolve from V-mon, Monodramon, Guilmon, DORUmon, Guilmon (X-Antibody), Dracomon, Greymon, Hackmon, Lunamon, and Sukamon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Coredramon (Blue) can evolve into Mega Seadramon, Megadramon (with certain Digimon of the Pendulum Ver.20th series), Aero V-dramon, Blue Meramon, Cyberdramon, Black Megalo Growmon, Megalo Growmon, Rize Greymon, Andromon (with Clockmon, Revolmon or Tankmon), Angewomon (with Angemon, Garurumon, Monochromon, or Starmon), Asuramon (with Greymon, Leomon or Igamon), Baalmon (with Porcupamon), Big Mamemon (with Guardromon or Mechanorimon), Dorbickmon (with or without certain Digimon from the Digimon Card Game), Duramon (with Bao Hackmon or Targetmon), Garudamon (with V-dramon, Togemon or Kiwimon), Groundramon (with or without certain Digimon of the Pendulum Ver.20th series), Jyagamon (with Kabuterimon, Tailmon, or Tortamon), Hangyomon (with Gesomon), Holy Angemon (with Tailmon), Ouryumon (with Huanglongmon and Coredramon Green), Piccolomon (with Gekomon or Kuwagamon), Pumpmon (with Bakemon, Devimon or Dokugumon), Savior Hackmon (with Zubaeagermon), Were Garurumon (with Garurumon, Hanumon, Meramon, or Wizarmon), Whamon Perfect (with Coelamon, Ebidramon, Ikkakumon, Rukamon, or Seadramon), and Wingdramon (with or without Coredramon Green or Devidramon).

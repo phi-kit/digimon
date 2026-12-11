@@ -1,3 +1,13 @@
 # Examon
 
 A Holy Knight Digimon which is one of the Digital World's sacred guardians, the "Royal Knights". As it is a Digimon which possesses an extraordinary data size, traditional digital tools were unable to completely render it, and its existence was discovered because it finally became possible to render it with the use of state-of-the-art digital tools. Though it belongs to the Royal Knights, it is simultaneously a being which stands at the top of all Dragon Digimon, and holds the alias of "Dragon Emperor". It possesses the gigantic, sentient wings "Caledfwlch" and the gigantic lance "Ambrosius". The Caledfwlch is a unique set of wings composed entirely of Chrome Digizoid, and at Caledfwlch's own will, it can at times change into wings for flight, or into a shield which defends Examon. The lance "Ambrosius" is loaded with special shells stocked with viruses which possess various effects, so Examon's attacks are quite diverse. Its Special Moves are stabbing the opponent with the Ambrosius and exploding all of its special shells, annihilating them from within (Avalon's Gate), and rocketing up to the exosphere and conducting a high-powered laser firing (Pendragon's Glory). Also, its "Dragonic Impact", in which it dives from the exosphere and performs a ramming attack shrouded in heat from friction with the atmosphere, mops up swaths of enemies with its accompanying shock wave.
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Examon can evolve from Megadramon, Metal Tyranomon (with Rize Greymon, Aero V-dramon, Vermillimon and DORUguremon), Okuwamon, Tailmon (Warp Evolution), Piyomon (Warp Evolution), Aero V-dramon (with Rize Greymon, Metal Tyranomon, Vermillimon and DORUguremon), Cyberdramon, Master Tyranomon, Vermillimon (with Rize Greymon, Aero V-dramon, Metal Tyranomon and DORUguremon), Megalo Growmon (Orange), DORUguremon (with or without Rize Greymon, Aero V-dramon, Metal Tyranomon and Vermillimon), Rize Greymon (with or without Aero V-dramon, Metal Tyranomon, Vermillimon and DORUguremon), Breakdramon (with or without Slayerdramon), Groundramon (with or without Wingdramon or Any Blue Lv.6 Digimon from the Digimon Card Game), Slayerdramon (with Breakdramon), and Wingdramon (with or without Groundramon or Any Green Lv.6 Digimon from the Digimon Card Game).
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Examon can evolve into Dukemon(Crimson Mode) (with Dukemon), Examon (X-Antibody) (with X-Antibody), and Shoutmon X7(Superior Mode) (with Every Digimon from the Digital World).

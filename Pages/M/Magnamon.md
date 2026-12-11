@@ -1,3 +1,13 @@
 # Magnamon
 
 An Armor-level Holy Knight Digimon that evolved through the power of the "Digimental of Miracles". The "Digimental of Miracles" possesses the attribute of "Metal", and is made of the super-metal "Chrome Digizoid". It possesses not only tremendous defensive ability, but also offensive power equivalent to that of an Ultimate Digimon or even greater, and it is also a member of the "Royal Knights". Those who acquire the power of the "Digimental of Miracles" are able to overcome any predicament they fall into through that miraculous power, and as such it is appropriately referred to as a Miracle Item. Its Special Moves are firing a shot of ball-shaped plasma (Plasma Shoot), and rapidly compressing space, then immediately and explosively expanding it, sweeping away surrounding enemies with a golden laser beam (Shining Gold Solar Storm).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Magnamon can evolve from Angemon (with V-mon and Ankylomon), Digitamamon, Patamon, Holy Angemon, Aero V-dramon (with V-mon, XV-mon, and Fladramon or a Data or Free Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Atlur Kabuterimon (Red), Agumon (Black), Ankylomon (with V-mon and Angemon), Coatlmon, Digmon, Dinobeemon (with a Data Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Fladramon (with or without V-mon, XV-mon, and Aero V-dramon), Lighdramon, Lynxmon, Agumon, Agumon (2006 Anime Version), Agumon (X-Antibody), Gold V-dramon, Greymon, Guardromon (Gold) (with the Digimental of Miracles), Paildramon (with or without a Data Attribute Perfect Digimon from the Vital Bracelet Digital Monster), Pico Devimon, Rapidmon Armor, Sagittarimon, Sukamon, Terriermon (with the Digimental of Miracles), V-mon (with or without the Digimental of Miracles or with Angemon and Ankylomon, or X, Aero V-dramon, and Fladramon), XV-mon (with or without the Digimental of Miracles or V-mon, Aero V-dramon, and Fladramon), Mantaraymon, Nefertimon, Opossummon, Submarimon, Togemogumon, Yaksamon, Pegasmon, Pipismon, Sethmon, Shadramon, Sheepmon, Shurimon, Harpymon, and Holsmon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Magnamon can evolve into Garudamon, Knightmon, Alphamon (with Holy Angemon or DORUguremon), Crossmon (with Parrotmon, Sinduramon and Yatagaramon 2006 Anime Version), Giga Seadramon, Imperialdramon(Fighter Mode) (with or without Imperialdramon: Dragon Mode), Imperialdramon(Paladin Mode) (Jogressed with Imperialdramon: Dragon Mode), Magna Garurumon (with Any Hybrid Digimon), Magnamon (X-Antibody) (with or without X-Antibody), Paildramon, Susanoomon (with Superstarmon), and Volcamon.

@@ -1,3 +1,13 @@
 # Bao Hackmon
 
 Hackmon underwent bouts of harsh training, honing its unparalleled battle instincts, and attained this form as it grew together with its spirit, technique, and physical strength. It continues its training as it aims for greater heights, amassing combat experience by battling strong foes and evolving into a skilled warrior the more it battles. As it matures, its aspiration of becoming a Royal Knight grows ever stronger, and it believes that what it is destined to achieve is determined not by what others tell it, but by deciding based on its own observations and inferences. Its Special Moves have all been powered up, and consist of slashing with its claws (Fif Cross), as well as rotating the blade on its tail about its axis and stabbing with it (Teen Blade); the move Burn Flame that it is capable of using for counterattacking has also risen in power remarkably. Furthermore, it is also able to bisect the enemy using the razor-sharp blades that protrude from its hind limbs (Dragless-spiker).
+
+## Evolution
+
+### Evolves From
+
+Across the Digital World's branching evolutionary paths, Bao Hackmon can evolve from Plotmon, Agumon (2006 Anime Version), Gumdramon, Hackmon, and Zubamon.
+
+### Evolves Into
+
+Depending on its training, environment, and special catalysts, Bao Hackmon can evolve into Etemon (with certain Digimon of the Pendulum Ver.20th series), Garummon (with the Beast Spirit of Light), Rize Greymon, Groundramon, Arresterdramon(Superior Mode), Aero V-dramon (with Birdramon or V-dramon), Andromon (with Revolmon), Anomalocarimon (with Coelamon), Asuramon (with Greymon or Leomon), Beowolfmon (with Growmon), Big Mamemon (with Tankmon, Clockmon, or Thunderballmon), Cyberdramon (with Greymon), Dagomon (with Gesomon or Octmon), Dark Knightmon (with Porcupamon), Dorbickmon (with or without certain Digimon from the Digimon Card Game), Duramon (with certain Digimon from the Pendulum Ver.20th series), Fantomon (with Bakemon), Garudamon (with V-dramon), Gerbemon (with Red Vegimon or Woodmon), Hangyomon (with Ebidramon or Seadramon), JESmon (Warp Evolution), Jyagamon (with Kabuterimon, Tailmon, or Tortamon), Lady Devimon (with Devimon), Megadramon (with Coredramon Blue or Coredramon Green), Metal Mamemon (with Igamon, Garurumon, Angemon, or Tailmon), Piccolomon (with Monochromon or Starmon), Pumpmon (with Meramon or Wizarmon), Savior Hackmon (with or without Targetmon or Zubaeagermon), Tonosama Gekomon (with Gekomon or Kuwagamon), Vamdemon (with Dokugumon), Waru Monzaemon (with Mechanorimon or Guardromon), Were Garurumon (with Garurumon or Hanumon), and Whamon Perfect (with Ikkakumon or Rukamon).
